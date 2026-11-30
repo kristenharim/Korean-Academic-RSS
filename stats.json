@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-11-30T01:13:16.758Z",
+  "lastUpdate": "2026-11-30T20:25:52.333Z",
   "totalItems": 150,
-  "totalArchived": 145025,
-  "newPapersAdded": 32,
+  "totalArchived": 145279,
+  "newPapersAdded": 254,
   "institutionBreakdown": {
-    "KAIST": 8,
-    "SNU": 37,
+    "KAIST": 11,
+    "SNU": 61,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 2,
-    "Korea University": 19,
-    "IBS": 100,
-    "UNIST": 0,
-    "Hanyang University": 5,
+    "POSTECH": 1,
+    "Korea University": 58,
+    "IBS": 40,
+    "UNIST": 1,
+    "Hanyang University": 2,
     "KIST": 4,
-    "GIST": 3,
-    "Kyung Hee University": 4,
-    "Pusan National University": 0
+    "GIST": 0,
+    "Kyung Hee University": 1,
+    "Pusan National University": 1
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 77,
-    "Cancer Research": 27,
-    "Biomedical": 27,
-    "Neuroscience": 8,
+    "Multidisciplinary": 74,
+    "Cancer Research": 16,
     "Materials Science": 7,
-    "Computer Science": 4
+    "Computer Science": 4,
+    "Biomedical": 38,
+    "Neuroscience": 11
   },
-  "multiInstitutional": 24,
+  "multiInstitutional": 26,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,8 +44,8 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
-    "date": "2026-11-29T11:00:00.000Z",
+    "title": "Baseline bias shapes apparent skill changes under rainfall-input scaling in an urban flood surrogate",
+    "date": "2026-11-30T11:00:00.000Z",
     "institutions": [
       "IBS",
       "KAIST"
