@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-11-30T20:25:52.333Z",
+  "lastUpdate": "2026-12-01T08:54:17.985Z",
   "totalItems": 150,
-  "totalArchived": 145279,
-  "newPapersAdded": 254,
+  "totalArchived": 145434,
+  "newPapersAdded": 155,
   "institutionBreakdown": {
-    "KAIST": 11,
-    "SNU": 61,
+    "KAIST": 15,
+    "SNU": 96,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 1,
-    "Korea University": 58,
-    "IBS": 40,
-    "UNIST": 1,
-    "Hanyang University": 2,
-    "KIST": 4,
-    "GIST": 0,
-    "Kyung Hee University": 1,
-    "Pusan National University": 1
+    "POSTECH": 0,
+    "Korea University": 61,
+    "IBS": 7,
+    "UNIST": 0,
+    "Hanyang University": 4,
+    "KIST": 5,
+    "GIST": 3,
+    "Kyung Hee University": 3,
+    "Pusan National University": 0
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 74,
-    "Cancer Research": 16,
-    "Materials Science": 7,
-    "Computer Science": 4,
-    "Biomedical": 38,
-    "Neuroscience": 11
+    "Cancer Research": 22,
+    "Multidisciplinary": 69,
+    "Biomedical": 40,
+    "Materials Science": 9,
+    "Computer Science": 5,
+    "Neuroscience": 5
   },
-  "multiInstitutional": 26,
+  "multiInstitutional": 38,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,13 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Baseline bias shapes apparent skill changes under rainfall-input scaling in an urban flood surrogate",
+    "title": "Tumour-resident <em>Helicobacter pylori</em> contributes to immunotherapy resistance in gastric cancer",
     "date": "2026-11-30T11:00:00.000Z",
     "institutions": [
+      "GIST",
       "IBS",
-      "KAIST"
+      "KAIST",
+      "SNU"
     ]
   }
 }
