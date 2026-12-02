@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-02T04:48:51.010Z",
+  "lastUpdate": "2026-12-02T15:32:27.365Z",
   "totalItems": 150,
-  "totalArchived": 145700,
-  "newPapersAdded": 266,
+  "totalArchived": 145853,
+  "newPapersAdded": 153,
   "institutionBreakdown": {
-    "KAIST": 13,
-    "SNU": 75,
+    "KAIST": 19,
+    "SNU": 36,
     "Yonsei University": 0,
     "SKKU": 0,
     "POSTECH": 1,
-    "Korea University": 67,
-    "IBS": 13,
-    "UNIST": 0,
-    "Hanyang University": 4,
-    "KIST": 4,
-    "GIST": 3,
-    "Kyung Hee University": 4,
-    "Pusan National University": 0
+    "Korea University": 11,
+    "IBS": 92,
+    "UNIST": 1,
+    "Hanyang University": 3,
+    "KIST": 1,
+    "GIST": 5,
+    "Kyung Hee University": 6,
+    "Pusan National University": 2
   },
   "subjectAreaBreakdown": {
-    "Biomedical": 34,
-    "Multidisciplinary": 79,
-    "Neuroscience": 8,
-    "Cancer Research": 19,
-    "Materials Science": 9,
-    "Computer Science": 1
+    "Multidisciplinary": 87,
+    "Biomedical": 31,
+    "Neuroscience": 12,
+    "Materials Science": 11,
+    "Cancer Research": 6,
+    "Computer Science": 3
   },
-  "multiInstitutional": 26,
+  "multiInstitutional": 21,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,11 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Sensory Subtypes of Peripheral Neuropathic Pain Identified by Cluster Analysis of painDETECT Symptom Profiles",
-    "date": "2026-12-01T11:00:00.000Z",
+    "title": "Lessons from SARS-CoV-2 mRNA immunizations on vaccine-induced CD8+ T cell immunity",
+    "date": "2026-12-02T11:00:00.000Z",
     "institutions": [
-      "KAIST",
-      "SNU"
+      "IBS",
+      "KAIST"
     ]
   }
 }
