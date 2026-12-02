@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-01T08:54:17.985Z",
+  "lastUpdate": "2026-12-02T04:48:51.010Z",
   "totalItems": 150,
-  "totalArchived": 145434,
-  "newPapersAdded": 155,
+  "totalArchived": 145700,
+  "newPapersAdded": 266,
   "institutionBreakdown": {
-    "KAIST": 15,
-    "SNU": 96,
+    "KAIST": 13,
+    "SNU": 75,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 0,
-    "Korea University": 61,
-    "IBS": 7,
+    "POSTECH": 1,
+    "Korea University": 67,
+    "IBS": 13,
     "UNIST": 0,
     "Hanyang University": 4,
-    "KIST": 5,
+    "KIST": 4,
     "GIST": 3,
-    "Kyung Hee University": 3,
+    "Kyung Hee University": 4,
     "Pusan National University": 0
   },
   "subjectAreaBreakdown": {
-    "Cancer Research": 22,
-    "Multidisciplinary": 69,
-    "Biomedical": 40,
+    "Biomedical": 34,
+    "Multidisciplinary": 79,
+    "Neuroscience": 8,
+    "Cancer Research": 19,
     "Materials Science": 9,
-    "Computer Science": 5,
-    "Neuroscience": 5
+    "Computer Science": 1
   },
-  "multiInstitutional": 38,
+  "multiInstitutional": 26,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,9 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Tumour-resident <em>Helicobacter pylori</em> contributes to immunotherapy resistance in gastric cancer",
-    "date": "2026-11-30T11:00:00.000Z",
+    "title": "Sensory Subtypes of Peripheral Neuropathic Pain Identified by Cluster Analysis of painDETECT Symptom Profiles",
+    "date": "2026-12-01T11:00:00.000Z",
     "institutions": [
-      "GIST",
-      "IBS",
       "KAIST",
       "SNU"
     ]
