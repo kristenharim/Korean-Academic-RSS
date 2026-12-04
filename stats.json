@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-03T20:07:06.423Z",
+  "lastUpdate": "2026-12-04T16:12:40.464Z",
   "totalItems": 150,
-  "totalArchived": 146350,
-  "newPapersAdded": 222,
+  "totalArchived": 146587,
+  "newPapersAdded": 237,
   "institutionBreakdown": {
-    "KAIST": 4,
-    "SNU": 58,
+    "KAIST": 15,
+    "SNU": 39,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 1,
-    "Korea University": 31,
-    "IBS": 72,
+    "POSTECH": 0,
+    "Korea University": 21,
+    "IBS": 100,
     "UNIST": 0,
-    "Hanyang University": 3,
-    "KIST": 2,
-    "GIST": 3,
-    "Kyung Hee University": 10,
-    "Pusan National University": 4
+    "Hanyang University": 4,
+    "KIST": 1,
+    "GIST": 1,
+    "Kyung Hee University": 1,
+    "Pusan National University": 3
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 85,
-    "Biomedical": 38,
-    "Cancer Research": 10,
-    "Computer Science": 3,
-    "Materials Science": 11,
-    "Neuroscience": 3
+    "Computer Science": 2,
+    "Biomedical": 36,
+    "Cancer Research": 21,
+    "Neuroscience": 4,
+    "Materials Science": 9,
+    "Multidisciplinary": 78
   },
-  "multiInstitutional": 28,
+  "multiInstitutional": 23,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,10 +44,13 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Evaluation of Magnetic Particle Imaging for Detection and Localization of Intracerebral Hemorrhage in a Mouse Model",
-    "date": "2026-12-03T11:00:00.000Z",
+    "title": "Advancing Organoid Computing Toward Personalized Biological Computing",
+    "date": "2026-12-04T11:00:00.000Z",
     "institutions": [
-      "KAIST"
+      "IBS",
+      "KAIST",
+      "KIST",
+      "SNU"
     ]
   }
 }
