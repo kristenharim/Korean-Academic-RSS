@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-04T16:12:40.464Z",
+  "lastUpdate": "2026-12-05T01:39:46.259Z",
   "totalItems": 150,
-  "totalArchived": 146587,
-  "newPapersAdded": 237,
+  "totalArchived": 146791,
+  "newPapersAdded": 204,
   "institutionBreakdown": {
-    "KAIST": 15,
-    "SNU": 39,
+    "KAIST": 11,
+    "SNU": 77,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 0,
-    "Korea University": 21,
-    "IBS": 100,
-    "UNIST": 0,
-    "Hanyang University": 4,
-    "KIST": 1,
-    "GIST": 1,
-    "Kyung Hee University": 1,
-    "Pusan National University": 3
+    "POSTECH": 1,
+    "Korea University": 74,
+    "IBS": 14,
+    "UNIST": 1,
+    "Hanyang University": 9,
+    "KIST": 2,
+    "GIST": 4,
+    "Kyung Hee University": 2,
+    "Pusan National University": 5
   },
   "subjectAreaBreakdown": {
-    "Computer Science": 2,
-    "Biomedical": 36,
-    "Cancer Research": 21,
-    "Neuroscience": 4,
-    "Materials Science": 9,
-    "Multidisciplinary": 78
+    "Cancer Research": 12,
+    "Multidisciplinary": 66,
+    "Computer Science": 3,
+    "Biomedical": 42,
+    "Neuroscience": 21,
+    "Materials Science": 6
   },
-  "multiInstitutional": 23,
+  "multiInstitutional": 36,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,13 +44,12 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Advancing Organoid Computing Toward Personalized Biological Computing",
+    "title": "Population-level characterization of an unusually long coding VNTR in MUC2 reveals short rare alleles associated with gastric cancer",
     "date": "2026-12-04T11:00:00.000Z",
     "institutions": [
       "IBS",
       "KAIST",
-      "KIST",
-      "SNU"
+      "Pusan National University"
     ]
   }
 }
