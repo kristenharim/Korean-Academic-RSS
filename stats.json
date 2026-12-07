@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-06T16:30:00.955Z",
+  "lastUpdate": "2026-12-07T01:05:36.356Z",
   "totalItems": 150,
-  "totalArchived": 147130,
-  "newPapersAdded": 192,
+  "totalArchived": 147148,
+  "newPapersAdded": 18,
   "institutionBreakdown": {
-    "KAIST": 6,
-    "SNU": 46,
+    "KAIST": 7,
+    "SNU": 49,
     "Yonsei University": 0,
     "SKKU": 0,
     "POSTECH": 0,
-    "Korea University": 42,
-    "IBS": 64,
+    "Korea University": 38,
+    "IBS": 69,
     "UNIST": 2,
-    "Hanyang University": 2,
-    "KIST": 0,
+    "Hanyang University": 3,
+    "KIST": 1,
     "GIST": 4,
-    "Kyung Hee University": 4,
+    "Kyung Hee University": 5,
     "Pusan National University": 2
   },
   "subjectAreaBreakdown": {
-    "Biomedical": 35,
-    "Materials Science": 4,
-    "Multidisciplinary": 87,
-    "Neuroscience": 4,
-    "Cancer Research": 16,
-    "Computer Science": 4
+    "Multidisciplinary": 82,
+    "Materials Science": 6,
+    "Computer Science": 5,
+    "Biomedical": 37,
+    "Cancer Research": 17,
+    "Neuroscience": 3
   },
-  "multiInstitutional": 20,
+  "multiInstitutional": 25,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,10 +44,11 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Twenty-Four Month Outcomes With Iptacopan in East-Asian Patients From APPLAUSE-IgAN",
+    "title": "Enhancing anaerobic digestion of dairy manure through microwave-alkali pretreatment: implications for methane yield, biodegradability, and digestion kinetics",
     "date": "2026-12-06T11:00:00.000Z",
     "institutions": [
-      "SNU"
+      "IBS",
+      "KAIST"
     ]
   }
 }
