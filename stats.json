@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-11T00:28:31.141Z",
+  "lastUpdate": "2026-12-11T09:38:23.646Z",
   "totalItems": 150,
-  "totalArchived": 148402,
-  "newPapersAdded": 218,
+  "totalArchived": 148535,
+  "newPapersAdded": 133,
   "institutionBreakdown": {
-    "KAIST": 8,
-    "SNU": 55,
+    "KAIST": 12,
+    "SNU": 77,
     "Yonsei University": 0,
     "SKKU": 0,
     "POSTECH": 3,
-    "Korea University": 46,
-    "IBS": 59,
+    "Korea University": 67,
+    "IBS": 22,
     "UNIST": 0,
-    "Hanyang University": 5,
+    "Hanyang University": 7,
     "KIST": 0,
     "GIST": 2,
-    "Kyung Hee University": 3,
+    "Kyung Hee University": 5,
     "Pusan National University": 0
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 90,
-    "Biomedical": 33,
-    "Materials Science": 7,
-    "Cancer Research": 13,
-    "Computer Science": 3,
-    "Neuroscience": 4
+    "Biomedical": 38,
+    "Multidisciplinary": 85,
+    "Neuroscience": 6,
+    "Materials Science": 6,
+    "Cancer Research": 10,
+    "Computer Science": 5
   },
-  "multiInstitutional": 30,
+  "multiInstitutional": 40,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,7 +44,7 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Gamified, Self-Guided Mobile Intervention Delivering Comprehensive Behavioral Intervention for Tics in Children and Adolescents: Protocol for a Pilot Multicenter Randomized Controlled Trial",
+    "title": "Clinical Characteristics of Patients With Obstructive Sleep Apnea and Atrial Fibrillation: A Retrospective Study Focusing on Sleep Parameters and Comorbidities",
     "date": "2026-12-10T11:00:00.000Z",
     "institutions": [
       "IBS",
