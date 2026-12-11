@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-10T08:08:40.972Z",
+  "lastUpdate": "2026-12-11T00:28:31.141Z",
   "totalItems": 150,
-  "totalArchived": 148184,
-  "newPapersAdded": 140,
+  "totalArchived": 148402,
+  "newPapersAdded": 218,
   "institutionBreakdown": {
-    "KAIST": 15,
-    "SNU": 56,
+    "KAIST": 8,
+    "SNU": 55,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 4,
-    "Korea University": 73,
-    "IBS": 18,
+    "POSTECH": 3,
+    "Korea University": 46,
+    "IBS": 59,
     "UNIST": 0,
-    "Hanyang University": 3,
-    "KIST": 4,
-    "GIST": 0,
-    "Kyung Hee University": 1,
-    "Pusan National University": 1
+    "Hanyang University": 5,
+    "KIST": 0,
+    "GIST": 2,
+    "Kyung Hee University": 3,
+    "Pusan National University": 0
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 80,
-    "Biomedical": 36,
+    "Multidisciplinary": 90,
+    "Biomedical": 33,
     "Materials Science": 7,
-    "Neuroscience": 6,
-    "Cancer Research": 19,
-    "Computer Science": 2
+    "Cancer Research": 13,
+    "Computer Science": 3,
+    "Neuroscience": 4
   },
-  "multiInstitutional": 21,
+  "multiInstitutional": 30,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,12 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Mechanisms of bystander T-cell activation in viral and metabolic liver disease and cirrhosis",
-    "date": "2026-12-09T11:00:00.000Z",
+    "title": "Gamified, Self-Guided Mobile Intervention Delivering Comprehensive Behavioral Intervention for Tics in Children and Adolescents: Protocol for a Pilot Multicenter Randomized Controlled Trial",
+    "date": "2026-12-10T11:00:00.000Z",
     "institutions": [
       "IBS",
-      "KAIST"
+      "KAIST",
+      "SNU"
     ]
   }
 }
