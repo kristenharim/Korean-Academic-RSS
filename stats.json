@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-12T10:03:12.229Z",
+  "lastUpdate": "2026-12-12T23:15:45.520Z",
   "totalItems": 150,
-  "totalArchived": 148899,
-  "newPapersAdded": 140,
+  "totalArchived": 149161,
+  "newPapersAdded": 262,
   "institutionBreakdown": {
-    "KAIST": 8,
-    "SNU": 88,
+    "KAIST": 24,
+    "SNU": 77,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 3,
-    "Korea University": 61,
-    "IBS": 15,
+    "POSTECH": 5,
+    "Korea University": 43,
+    "IBS": 19,
     "UNIST": 0,
-    "Hanyang University": 3,
-    "KIST": 1,
-    "GIST": 4,
-    "Kyung Hee University": 5,
-    "Pusan National University": 2
+    "Hanyang University": 0,
+    "KIST": 0,
+    "GIST": 3,
+    "Kyung Hee University": 8,
+    "Pusan National University": 3
   },
   "subjectAreaBreakdown": {
-    "Biomedical": 30,
-    "Multidisciplinary": 84,
-    "Materials Science": 8,
+    "Multidisciplinary": 74,
+    "Biomedical": 39,
+    "Computer Science": 4,
+    "Materials Science": 11,
     "Cancer Research": 17,
-    "Neuroscience": 3,
-    "Computer Science": 8
+    "Neuroscience": 5
   },
-  "multiInstitutional": 34,
+  "multiInstitutional": 26,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,13 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Gamigwibitang combined with controlled ovarian hyperstimulation in women with idiopathic premature ovarian insufficiency and high baseline cortisol: A propensity score-matched retrospective cohort study",
-    "date": "2026-12-11T11:00:00.000Z",
+    "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
+    "date": "2026-12-12T11:00:00.000Z",
     "institutions": [
+      "GIST",
       "IBS",
       "KAIST",
+      "Korea University",
       "SNU"
     ]
   }
