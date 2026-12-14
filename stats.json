@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-13T22:58:58.486Z",
+  "lastUpdate": "2026-12-14T08:32:45.727Z",
   "totalItems": 150,
-  "totalArchived": 149339,
-  "newPapersAdded": 178,
+  "totalArchived": 149422,
+  "newPapersAdded": 83,
   "institutionBreakdown": {
-    "KAIST": 33,
-    "SNU": 74,
+    "KAIST": 25,
+    "SNU": 26,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 3,
-    "Korea University": 14,
-    "IBS": 51,
+    "POSTECH": 1,
+    "Korea University": 13,
+    "IBS": 100,
     "UNIST": 0,
-    "Hanyang University": 3,
-    "KIST": 2,
-    "GIST": 2,
-    "Kyung Hee University": 9,
-    "Pusan National University": 4
+    "Hanyang University": 5,
+    "KIST": 1,
+    "GIST": 3,
+    "Kyung Hee University": 2,
+    "Pusan National University": 7
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 90,
-    "Biomedical": 30,
-    "Computer Science": 5,
-    "Cancer Research": 13,
-    "Neuroscience": 6,
-    "Materials Science": 6
+    "Biomedical": 27,
+    "Multidisciplinary": 88,
+    "Cancer Research": 22,
+    "Computer Science": 2,
+    "Neuroscience": 8,
+    "Materials Science": 3
   },
-  "multiInstitutional": 30,
+  "multiInstitutional": 21,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,11 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries",
+    "title": "Microphysiological Systems for Preclinical Evaluation of Cell Therapy",
     "date": "2026-12-13T11:00:00.000Z",
     "institutions": [
-      "KAIST",
-      "SNU"
+      "IBS",
+      "KAIST"
     ]
   }
 }
