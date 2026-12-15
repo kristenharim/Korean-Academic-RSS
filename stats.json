@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-14T08:32:45.727Z",
+  "lastUpdate": "2026-12-15T03:55:34.901Z",
   "totalItems": 150,
-  "totalArchived": 149422,
-  "newPapersAdded": 83,
+  "totalArchived": 149688,
+  "newPapersAdded": 266,
   "institutionBreakdown": {
-    "KAIST": 25,
-    "SNU": 26,
+    "KAIST": 10,
+    "SNU": 79,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 1,
-    "Korea University": 13,
-    "IBS": 100,
-    "UNIST": 0,
-    "Hanyang University": 5,
-    "KIST": 1,
+    "POSTECH": 8,
+    "Korea University": 59,
+    "IBS": 15,
+    "UNIST": 3,
+    "Hanyang University": 8,
+    "KIST": 2,
     "GIST": 3,
-    "Kyung Hee University": 2,
-    "Pusan National University": 7
+    "Kyung Hee University": 5,
+    "Pusan National University": 5
   },
   "subjectAreaBreakdown": {
-    "Biomedical": 27,
-    "Multidisciplinary": 88,
-    "Cancer Research": 22,
-    "Computer Science": 2,
-    "Neuroscience": 8,
-    "Materials Science": 3
+    "Multidisciplinary": 72,
+    "Biomedical": 35,
+    "Materials Science": 10,
+    "Cancer Research": 6,
+    "Neuroscience": 25,
+    "Computer Science": 2
   },
-  "multiInstitutional": 21,
+  "multiInstitutional": 39,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,9 +44,10 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Microphysiological Systems for Preclinical Evaluation of Cell Therapy",
-    "date": "2026-12-13T11:00:00.000Z",
+    "title": "Block-copolymer-directed manganese oxide-mesoporous carbon composites for lithium storage",
+    "date": "2026-12-14T11:00:00.000Z",
     "institutions": [
+      "GIST",
       "IBS",
       "KAIST"
     ]
