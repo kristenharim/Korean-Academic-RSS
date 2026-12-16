@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-16T08:54:49.878Z",
+  "lastUpdate": "2026-12-16T18:11:03.934Z",
   "totalItems": 150,
-  "totalArchived": 150218,
-  "newPapersAdded": 139,
+  "totalArchived": 150429,
+  "newPapersAdded": 211,
   "institutionBreakdown": {
-    "KAIST": 19,
-    "SNU": 81,
+    "KAIST": 9,
+    "SNU": 48,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 4,
-    "Korea University": 65,
-    "IBS": 5,
-    "UNIST": 1,
-    "Hanyang University": 5,
-    "KIST": 0,
-    "GIST": 2,
-    "Kyung Hee University": 11,
-    "Pusan National University": 5
+    "POSTECH": 1,
+    "Korea University": 40,
+    "IBS": 76,
+    "UNIST": 0,
+    "Hanyang University": 1,
+    "KIST": 3,
+    "GIST": 3,
+    "Kyung Hee University": 4,
+    "Pusan National University": 1
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 78,
-    "Biomedical": 41,
-    "Computer Science": 5,
-    "Cancer Research": 13,
-    "Neuroscience": 5,
-    "Materials Science": 8
+    "Multidisciplinary": 88,
+    "Materials Science": 13,
+    "Biomedical": 28,
+    "Computer Science": 6,
+    "Cancer Research": 9,
+    "Neuroscience": 6
   },
-  "multiInstitutional": 37,
+  "multiInstitutional": 26,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,9 +44,10 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Sustainable Biocatalytic Methylation of Flavonoids and Stilbenes by Engineered OMT12257 for the Bioactive Natural Product Derivatives",
-    "date": "2026-12-15T11:00:00.000Z",
+    "title": "Oilfield brine utilization for mineral recovery and CO<sub>2</sub> capture: A preliminary study on Montney flowback and produced water from Western Canada",
+    "date": "2026-12-16T11:00:00.000Z",
     "institutions": [
+      "IBS",
       "KAIST"
     ]
   }
