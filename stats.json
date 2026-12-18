@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-17T22:43:15.619Z",
+  "lastUpdate": "2026-12-18T14:11:34.025Z",
   "totalItems": 150,
-  "totalArchived": 150883,
-  "newPapersAdded": 168,
+  "totalArchived": 151117,
+  "newPapersAdded": 234,
   "institutionBreakdown": {
-    "KAIST": 12,
-    "SNU": 47,
+    "KAIST": 14,
+    "SNU": 37,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 1,
-    "Korea University": 31,
-    "IBS": 68,
+    "POSTECH": 2,
+    "Korea University": 13,
+    "IBS": 100,
     "UNIST": 0,
-    "Hanyang University": 6,
-    "KIST": 1,
-    "GIST": 3,
-    "Kyung Hee University": 3,
-    "Pusan National University": 2
+    "Hanyang University": 1,
+    "KIST": 2,
+    "GIST": 2,
+    "Kyung Hee University": 1,
+    "Pusan National University": 3
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 71,
-    "Cancer Research": 10,
-    "Materials Science": 11,
-    "Biomedical": 31,
-    "Neuroscience": 24,
-    "Computer Science": 3
+    "Multidisciplinary": 74,
+    "Neuroscience": 8,
+    "Cancer Research": 20,
+    "Computer Science": 6,
+    "Biomedical": 27,
+    "Materials Science": 15
   },
-  "multiInstitutional": 19,
+  "multiInstitutional": 17,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,10 +44,12 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Direct Access to the Enantiopurity and Absolute Configuration of α-Chiral Primary Amines via 19F DOSY NMR",
-    "date": "2026-12-17T11:00:00.000Z",
+    "title": "Two-Step Chronoamperometric Sensing of Extracellular Hydrogen Peroxide from Living Cells Using a Pt Nanoparticle/ITO Electrode",
+    "date": "2026-12-18T11:00:00.000Z",
     "institutions": [
-      "KAIST"
+      "IBS",
+      "KAIST",
+      "SNU"
     ]
   }
 }
