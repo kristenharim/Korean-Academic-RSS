@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-18T22:40:58.702Z",
+  "lastUpdate": "2026-12-19T13:28:00.460Z",
   "totalItems": 150,
-  "totalArchived": 151240,
-  "newPapersAdded": 123,
+  "totalArchived": 151425,
+  "newPapersAdded": 185,
   "institutionBreakdown": {
-    "KAIST": 9,
-    "SNU": 43,
+    "KAIST": 18,
+    "SNU": 71,
     "Yonsei University": 0,
     "SKKU": 0,
     "POSTECH": 1,
-    "Korea University": 29,
-    "IBS": 84,
-    "UNIST": 0,
-    "Hanyang University": 3,
-    "KIST": 2,
-    "GIST": 2,
-    "Kyung Hee University": 2,
-    "Pusan National University": 0
+    "Korea University": 11,
+    "IBS": 74,
+    "UNIST": 1,
+    "Hanyang University": 5,
+    "KIST": 4,
+    "GIST": 3,
+    "Kyung Hee University": 10,
+    "Pusan National University": 2
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 96,
-    "Neuroscience": 6,
-    "Cancer Research": 16,
-    "Computer Science": 2,
-    "Biomedical": 19,
-    "Materials Science": 11
+    "Multidisciplinary": 74,
+    "Biomedical": 31,
+    "Neuroscience": 27,
+    "Cancer Research": 10,
+    "Materials Science": 6,
+    "Computer Science": 2
   },
-  "multiInstitutional": 21,
+  "multiInstitutional": 37,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,12 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
-    "date": "2026-12-18T11:00:00.000Z",
+    "title": "A regulatory triad of AtMYBL3, GLK1, and ORE1 integrates chloroplast function with transcriptional control of leaf senescence",
+    "date": "2026-12-19T11:00:00.000Z",
     "institutions": [
       "IBS",
-      "KAIST"
+      "KAIST",
+      "SNU"
     ]
   }
 }
