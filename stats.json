@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-22T15:12:09.405Z",
+  "lastUpdate": "2026-12-22T23:45:28.054Z",
   "totalItems": 150,
-  "totalArchived": 152143,
-  "newPapersAdded": 208,
+  "totalArchived": 152274,
+  "newPapersAdded": 131,
   "institutionBreakdown": {
-    "KAIST": 20,
-    "SNU": 28,
+    "KAIST": 5,
+    "SNU": 37,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 1,
-    "Korea University": 18,
-    "IBS": 100,
-    "UNIST": 2,
-    "Hanyang University": 3,
-    "KIST": 1,
-    "GIST": 1,
-    "Kyung Hee University": 5,
+    "POSTECH": 0,
+    "Korea University": 35,
+    "IBS": 84,
+    "UNIST": 0,
+    "Hanyang University": 2,
+    "KIST": 3,
+    "GIST": 2,
+    "Kyung Hee University": 6,
     "Pusan National University": 3
   },
   "subjectAreaBreakdown": {
-    "Biomedical": 28,
-    "Multidisciplinary": 93,
-    "Materials Science": 8,
-    "Cancer Research": 13,
-    "Computer Science": 3,
-    "Neuroscience": 5
+    "Materials Science": 9,
+    "Biomedical": 35,
+    "Multidisciplinary": 72,
+    "Neuroscience": 10,
+    "Cancer Research": 19,
+    "Computer Science": 5
   },
-  "multiInstitutional": 21,
+  "multiInstitutional": 18,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,10 +44,9 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Spectroscopic approaches for the characterization of small extracellular vesicles: advances and applications in biomedical diagnostics",
+    "title": "Carbon-Free Ultralight Aluminum Current Collectors with a Porous/Dense Bilayer toward Ambient Li-Air Batteries",
     "date": "2026-12-22T11:00:00.000Z",
     "institutions": [
-      "IBS",
       "KAIST"
     ]
   }
