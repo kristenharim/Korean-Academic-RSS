@@ -1,30 +1,30 @@
 {
-  "lastUpdate": "2026-12-22T01:16:40.051Z",
+  "lastUpdate": "2026-12-22T15:12:09.405Z",
   "totalItems": 150,
-  "totalArchived": 151935,
-  "newPapersAdded": 83,
+  "totalArchived": 152143,
+  "newPapersAdded": 208,
   "institutionBreakdown": {
-    "KAIST": 13,
-    "SNU": 39,
+    "KAIST": 20,
+    "SNU": 28,
     "Yonsei University": 0,
     "SKKU": 0,
     "POSTECH": 1,
-    "Korea University": 21,
-    "IBS": 92,
+    "Korea University": 18,
+    "IBS": 100,
     "UNIST": 2,
-    "Hanyang University": 2,
-    "KIST": 2,
-    "GIST": 3,
-    "Kyung Hee University": 4,
-    "Pusan National University": 1
+    "Hanyang University": 3,
+    "KIST": 1,
+    "GIST": 1,
+    "Kyung Hee University": 5,
+    "Pusan National University": 3
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 87,
-    "Biomedical": 34,
-    "Materials Science": 5,
-    "Computer Science": 6,
-    "Cancer Research": 11,
-    "Neuroscience": 7
+    "Biomedical": 28,
+    "Multidisciplinary": 93,
+    "Materials Science": 8,
+    "Cancer Research": 13,
+    "Computer Science": 3,
+    "Neuroscience": 5
   },
   "multiInstitutional": 21,
   "institutions": [
@@ -44,8 +44,8 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Microscale wall irregularities amplify intermittent congestion in termite tunnel traffic",
-    "date": "2026-12-21T11:00:00.000Z",
+    "title": "Spectroscopic approaches for the characterization of small extracellular vesicles: advances and applications in biomedical diagnostics",
+    "date": "2026-12-22T11:00:00.000Z",
     "institutions": [
       "IBS",
       "KAIST"
