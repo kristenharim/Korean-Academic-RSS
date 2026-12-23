@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-22T23:45:28.054Z",
+  "lastUpdate": "2026-12-23T15:01:18.206Z",
   "totalItems": 150,
-  "totalArchived": 152274,
-  "newPapersAdded": 131,
+  "totalArchived": 152487,
+  "newPapersAdded": 213,
   "institutionBreakdown": {
-    "KAIST": 5,
-    "SNU": 37,
+    "KAIST": 18,
+    "SNU": 33,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 0,
-    "Korea University": 35,
-    "IBS": 84,
-    "UNIST": 0,
+    "POSTECH": 2,
+    "Korea University": 11,
+    "IBS": 100,
+    "UNIST": 1,
     "Hanyang University": 2,
-    "KIST": 3,
-    "GIST": 2,
-    "Kyung Hee University": 6,
-    "Pusan National University": 3
+    "KIST": 1,
+    "GIST": 3,
+    "Kyung Hee University": 2,
+    "Pusan National University": 4
   },
   "subjectAreaBreakdown": {
-    "Materials Science": 9,
-    "Biomedical": 35,
-    "Multidisciplinary": 72,
-    "Neuroscience": 10,
-    "Cancer Research": 19,
-    "Computer Science": 5
+    "Materials Science": 12,
+    "Multidisciplinary": 82,
+    "Cancer Research": 13,
+    "Computer Science": 4,
+    "Neuroscience": 4,
+    "Biomedical": 35
   },
-  "multiInstitutional": 18,
+  "multiInstitutional": 21,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,9 +44,10 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Carbon-Free Ultralight Aluminum Current Collectors with a Porous/Dense Bilayer toward Ambient Li-Air Batteries",
-    "date": "2026-12-22T11:00:00.000Z",
+    "title": "Beyond strain-release functionalization: deconstructive strategies in bicyclo[1.1.0]butane chemistry",
+    "date": "2026-12-23T11:00:00.000Z",
     "institutions": [
+      "IBS",
       "KAIST"
     ]
   }
