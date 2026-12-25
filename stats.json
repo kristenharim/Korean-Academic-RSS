@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-24T23:24:27.728Z",
+  "lastUpdate": "2026-12-25T14:58:39.884Z",
   "totalItems": 150,
-  "totalArchived": 153015,
-  "newPapersAdded": 177,
+  "totalArchived": 153140,
+  "newPapersAdded": 125,
   "institutionBreakdown": {
-    "KAIST": 7,
-    "SNU": 52,
+    "KAIST": 9,
+    "SNU": 66,
     "Yonsei University": 0,
     "SKKU": 0,
     "POSTECH": 3,
-    "Korea University": 47,
-    "IBS": 53,
+    "Korea University": 62,
+    "IBS": 26,
     "UNIST": 0,
     "Hanyang University": 2,
-    "KIST": 1,
+    "KIST": 3,
     "GIST": 3,
-    "Kyung Hee University": 2,
-    "Pusan National University": 2
+    "Kyung Hee University": 3,
+    "Pusan National University": 3
   },
   "subjectAreaBreakdown": {
-    "Biomedical": 24,
+    "Multidisciplinary": 84,
+    "Biomedical": 26,
     "Neuroscience": 6,
-    "Multidisciplinary": 85,
     "Cancer Research": 22,
     "Materials Science": 10,
-    "Computer Science": 3
+    "Computer Science": 2
   },
-  "multiInstitutional": 15,
+  "multiInstitutional": 21,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,11 +44,10 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Association of AI Academic Dependency and AI Self-Efficacy with Clinical Reasoning Among Clinical Practicum Students with Experience Using Generative AI: The Role of AI Ethical Awareness",
-    "date": "2026-12-24T11:00:00.000Z",
+    "title": "Correlating Optical and Microscopic Purity for Ultraclean Single-Chirality Carbon Nanotube with Perfect van der Waals Spacing",
+    "date": "2026-12-25T11:00:00.000Z",
     "institutions": [
-      "IBS",
-      "KAIST"
+      "IBS"
     ]
   }
 }
