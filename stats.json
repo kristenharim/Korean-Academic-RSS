@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-25T23:22:55.373Z",
+  "lastUpdate": "2026-12-26T14:21:15.743Z",
   "totalItems": 150,
-  "totalArchived": 153157,
-  "newPapersAdded": 17,
+  "totalArchived": 153273,
+  "newPapersAdded": 116,
   "institutionBreakdown": {
-    "KAIST": 9,
-    "SNU": 67,
+    "KAIST": 12,
+    "SNU": 42,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 3,
-    "Korea University": 53,
-    "IBS": 33,
-    "UNIST": 0,
+    "POSTECH": 1,
+    "Korea University": 18,
+    "IBS": 100,
+    "UNIST": 1,
     "Hanyang University": 2,
-    "KIST": 3,
-    "GIST": 3,
+    "KIST": 4,
+    "GIST": 2,
     "Kyung Hee University": 3,
-    "Pusan National University": 3
+    "Pusan National University": 4
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 85,
-    "Biomedical": 27,
-    "Neuroscience": 8,
-    "Computer Science": 4,
-    "Cancer Research": 18,
-    "Materials Science": 8
+    "Multidisciplinary": 78,
+    "Neuroscience": 13,
+    "Biomedical": 28,
+    "Cancer Research": 17,
+    "Materials Science": 8,
+    "Computer Science": 6
   },
-  "multiInstitutional": 20,
+  "multiInstitutional": 24,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,10 +44,11 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Cortical thickness in seniors living with grandchildren: a sex-dependent association in the somatosensory cortex",
-    "date": "2026-12-25T11:00:00.000Z",
+    "title": "Optical-Computational Synergy in Open-Top Backscattering Microscopy Enables Label-Free Imaging of Intercellular Networks and Organelle Dynamics",
+    "date": "2026-12-26T11:00:00.000Z",
     "institutions": [
-      "Korea University",
+      "IBS",
+      "KAIST",
       "SNU"
     ]
   }
