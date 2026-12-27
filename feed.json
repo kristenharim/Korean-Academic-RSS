@@ -1,17 +1,17 @@
 {
   "title": "Korean Academic Publications with ML Classification",
   "description": "Latest research from top Korean institutions with AI-powered subject classification",
-  "lastBuildDate": "2026-12-27T14:43:36.291Z",
+  "lastBuildDate": "2026-12-27T22:49:20.220Z",
   "totalItems": 150,
-  "totalArchived": 153464,
-  "newPapersAdded": 119,
+  "totalArchived": 153474,
+  "newPapersAdded": 10,
   "institutionBreakdown": {
     "KAIST": 6,
-    "SNU": 35,
+    "SNU": 33,
     "Yonsei University": 0,
     "SKKU": 0,
     "POSTECH": 3,
-    "Korea University": 24,
+    "Korea University": 23,
     "IBS": 100,
     "UNIST": 1,
     "Hanyang University": 4,
@@ -22,10 +22,10 @@
   },
   "subjectAreaBreakdown": {
     "Multidisciplinary": 90,
-    "Neuroscience": 9,
-    "Biomedical": 33,
-    "Cancer Research": 11,
-    "Materials Science": 3,
+    "Biomedical": 34,
+    "Materials Science": 4,
+    "Neuroscience": 8,
+    "Cancer Research": 10,
     "Computer Science": 4
   },
   "mlClassificationEnabled": false,
@@ -47,7 +47,7 @@
   "items": [
     {
       "title": "Spatiotemporal Mapping of Ferroptosis in Nonalcoholic Fatty Liver Disease With a Dual-RONS Probe",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243517/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243517/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Nonalcoholic fatty liver disease (NAFLD) is driven by persistent metabolic dysregulation and lipid overload, which promote oxidative injury and progressive hepatic dysfunction. Ferroptosis-associated lipid peroxidation has emerged as an important contributor to NAFLD progression, highlighting the need to resolve how distinct reactive species evolve during disease development and therapeutic intervention. Here, we report HCl-ONO, a single-molecule fluorescent probe for paired monitoring of...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -63,8 +63,168 @@
       "conclusion": null
     },
     {
+      "title": "Multifunctional Fe<sub>2</sub>SiO<sub>4</sub> Transition Interlayer Simultaneously Optimizes Interfacial Stability and Electromagnetic Performance in High-Silicon Steel Soft Magnetic Composites",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243653/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "High-silicon steel soft magnetic composites (HS-SMCs) suffer from thermal-expansion mismatch between the FeSi matrix and conventional ceramic insulating layers, driving interfacial cracking and performance decay under service conditions. This research addresses this challenge by constructing a ∼50 nm Fe(2)SiO(4) transition interlayer in situ via a TiO(2) oxygen-release-induced interfacial reaction during sintering at 900°C, transforming the abrupt FeSi/TiO(2) contact into an...",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243653",
+      "subjectArea": "Multidisciplinary",
+      "confidence": 0.5,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": null
+    },
+    {
+      "title": "Dynamic Nuclear Polarization of Fluid-Phase Lipid Bilayers Using Triarylmethyl Radicals",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243650/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "Dynamic nuclear polarization (DNP) provides an effective solution to the sensitivity limitations inherent to nuclear magnetic resonance (NMR) spectroscopy. However, achieving high DNP efficiency in heterogeneous environments, such as membranes, requires specialized polarizing agents. This study reports a systematic optimization strategy for triarylmethyl (TAM) radicals tailored specifically for high-field DNP measurements within fluid-phase lipid bilayers. Our results show that the radical's...",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243650",
+      "subjectArea": "Multidisciplinary",
+      "confidence": 0.5,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": "that the radical's"
+    },
+    {
+      "title": "Development of a self-report tool to assess diabetes-related worries, fears and burdens in women with gestational diabetes mellitus: The GDM-21-A mixed-methods developmental study",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243649/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "CONCLUSIONS: A new standardised self-report tool for assessing worries, fears and burdens of women with GDM was developed: the GDM-21. Participating women with GDM rated the questions as highly relevant and directly reflecting their personal concerns and burdens. The derived scale can support research as well as clinical practice in this important field. A comprehensive validation and norming study will subsequently be conducted in a separate, larger sample.",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243649",
+      "subjectArea": "Biomedical",
+      "confidence": 0.8,
+      "journal": null,
+      "objective": null,
+      "significance": "field",
+      "conclusion": "A new standardised self-report tool for assessing worries, fears and burdens of women with GDM was developed: the GDM-21. Participating women with GDM rated the questions as highly relevant and directly reflecting their personal concerns and burdens"
+    },
+    {
+      "title": "LYAR Controls Epigenetic Chromatin State to Repress Gene Expression via Redundant N-Terminal Zinc Finger Domains",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243643/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "LYAR is a conserved protein with two N-terminal zinc finger domains (resembling a putative DNA-binding module), which is involved in RNA processing, epigenetic and genetic control of gene expression and is considered a promoter of carcinogenesis. LYAR had been hypothesized to affect cellular processes acting as a conventional transcription factor based on the functionality of its zinc-finger domains. This view had been reinforced by the ability of LYAR to control gene expression mainly...",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243643",
+      "subjectArea": "Multidisciplinary",
+      "confidence": 0.5,
+      "journal": "cell",
+      "objective": null,
+      "significance": null,
+      "conclusion": null
+    },
+    {
+      "title": "Post-Discharge Sodium-Glucose Cotransporter-2 Inhibitor Exposure and Clinical Outcomes After Hospitalization for Genitourinary Infection",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243616/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "CONCLUSION: Among Veterans hospitalized for genitourinary infections, post-discharge SGLT2i use was associated with lower risk of modified MACE with increased risk of complicated and uncomplicated genitourinary infections. These findings highlight the need for individualized risk-benefit assessment.",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243616",
+      "subjectArea": "Biomedical",
+      "confidence": 0.8,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": "Among Veterans hospitalized for genitourinary infections, post-discharge SGLT2i use was associated with lower risk of modified MACE with increased risk of complicated and uncomplicated genitourinary infections. These findings highlight the need for individualized risk-benefit assessment"
+    },
+    {
+      "title": "Therapeutic Remodeling and Dynamic Molecular Monitoring of Diabetic Wounds",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243615/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "Chronic wounds arise from persistent metabolic and inflammatory dysregulation and remain a major challenge in regenerative medicine. Although numerous bioactive materials have been developed to modulate pathological wound microenvironments, therapeutic efficacy is typically evaluated by delayed macroscopic outcomes, with limited access to the dynamic molecular states that govern regeneration. Here, we develop a molecular feedback-guided regenerative nanoplatform that integrates therapeutic...",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243615",
+      "subjectArea": "Materials Science",
+      "confidence": 0.8,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": null
+    },
+    {
+      "title": "Cooperative Regulation of Membrane Domain Registration by Lipid Headgroup Properties and Cholesterol Dynamics",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243610/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "The lateral organization of lipid domains and their coupling across the two leaflets are central to the structure of plasma membranes, yet the molecular determinants of domain registration and antiregistration remain incompletely understood. Here, we employ coarse-grained molecular dynamics simulations to investigate how lipid headgroup properties and cholesterol (CHOL) concentration regulate domain registration and antiregistration in symmetric model bilayers. Using a headgroup-interpolation...",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243610",
+      "subjectArea": "Multidisciplinary",
+      "confidence": 0.5,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": null
+    },
+    {
+      "title": "Atypical Basal Cell Carcinoma of the Caruncle in a Young Woman",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243606/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "No abstract",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243606",
+      "subjectArea": "Multidisciplinary",
+      "confidence": 0.5,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": null
+    },
+    {
+      "title": "Bulk-to-Interface Synergy of Intrinsic Cs-Amino Zeolite/PVDF Electrolytes Upcycled From Lithium Slag for Dendrite-Free Lithium Metal Batteries",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243590/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "Solid polymer electrolytes suffer from low Li^(+) transference numbers and uncontrolled dendrite growth, limiting their practical application in lithium metal batteries. Herein, we report a dual-strategy zeolite filler design that synergistically couples amine-functionalized interfaces with Cs^(+) released from the zeolite framework to address these challenges. The Cs-containing APTES-grafted 13X zeolite, synthesized directly from lithium slag waste, serves as a multifunctional filler in a...",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243590",
+      "subjectArea": "Multidisciplinary",
+      "confidence": 0.5,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": null
+    },
+    {
+      "title": "PA-SMAD2 palmitoylation as a metabolic checkpoint in Treg differentiation and immunotherapy in hepatocellular carcinoma",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243574/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
+      "description": "CONCLUSIONS: PA-induced SMAD2 palmitoylation is a key mechanism linking lipid accumulation to immune tolerance in HCC. Targeting the PA-SMAD2 axis with 6253-0511 offers a novel therapeutic strategy to disrupt lipid-driven Treg suppression and potentiate combined immunotherapy in HCC.",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "institutions": [
+        "IBS"
+      ],
+      "pmid": "43243574",
+      "subjectArea": "Multidisciplinary",
+      "confidence": 0.5,
+      "journal": null,
+      "objective": null,
+      "significance": null,
+      "conclusion": "PA-induced SMAD2 palmitoylation is a key mechanism linking lipid accumulation to immune tolerance in HCC. Targeting the PA-SMAD2 axis with 6253-0511 offers a novel therapeutic strategy to disrupt lipid-driven Treg suppression and potentiate combined immunotherapy in HCC"
+    },
+    {
       "title": "Laser Microdissection-Based Mass Spectrometry Analyses of Brain Diseases",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243560/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243560/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Laser microdissection (LMD) has become an essential tool for spatially resolved molecular analysis, enabling researchers to isolate defined regions of interest (ROIs) from heterogeneous tissues with high precision and minimal contamination. The integration of LMD with downstream genomic, transcriptomic, and proteomic workflows has expanded the capacity to interrogate biological complexity within intact tissue architecture. In this review, we summarize current LMD platforms, highlighting their...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -80,7 +240,7 @@
     },
     {
       "title": "Wernicke encephalopathy after initiation of thyroid hormone replacement therapy in a patient with liver cirrhosis and hypothyroidism: A case report",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243558/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243558/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Wernicke encephalopathy (WE) is a neurological emergency caused by thiamine deficiency and is classically associated with alcohol use disorder, but it can also occur in the setting of malnutrition and increased metabolic demand. We report a case of WE in a 75-year-old woman with liver cirrhosis and chronic malnutrition who developed it shortly after initiating thyroid hormone replacement therapy for severe hypothyroidism (TSH 134 μIU/mL). Due to long-standing mandibular pain and progressive...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -96,7 +256,7 @@
     },
     {
       "title": "Farming Injuries in New York State: Injury Mechanism, Severity, Emergency Department Charges, and Age: 2018-2022",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243553/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243553/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: We found strong differences by age in agricultural injuries in New York State: older workers sustained increased fall-related injuries, greater injury severity, and higher ED charges. Across all ages, ED visits were primarily covered by public insurance, reflecting both Medicare dependency among older workers and Medicaid or HRSA reliance among younger seasonal and migrant workers. Our findings suggest a need for age-targeted farm safety interventions and highlight the public cost...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -112,7 +272,7 @@
     },
     {
       "title": "Near-Ideal Elastic Polymer Electrolyte Enables Li<sub>2</sub>O-Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid-State Lithium-Metal Batteries",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243546/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243546/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Stabilization of Li-metal anodes remains a key challenge in solid-state Li-metal batteries, as both the solid-electrolyte interphase (SEI) chemistry and electrolyte-Li interfacial mechanics govern the reversibility of lithium plating/stripping. Despite extensive efforts devoted to constructing favorable inorganic-rich SEIs, solid-state electrolyte designs that synergistically integrate SEI regulation with adaptive interfacial mechanics for persistent Li-anode stabilization remain scarce. Here,...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -128,7 +288,7 @@
     },
     {
       "title": "Long-Lived Charge-Transfer States in a Bicarbonate-Exfoliated Hydrogen-Bonded Organic Framework for Aqueous CO<sub>2</sub> Photoreduction",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243536/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243536/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Photocatalytic CO(2) reduction (PCO(2)R) in fully aqueous solutions serves as a sustainable means of CO(2) utilization, but the generally severe charge recombination of water-compatible light absorbers hinders its efficacy. Herein, we put forward a bicarbonate-exfoliation strategy to improve the charge separation of several hydrogen-bonded organic frameworks (HOFs) by dispersing the bulk HOF particles in aqueous alkali bicarbonate solutions to yield ultrafine aggregates. As exemplified by a...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -144,7 +304,7 @@
     },
     {
       "title": "Hydration-Triggered Phosphorescence Enhancement",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243529/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243529/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "For organic room-temperature phosphorescence (RTP) in aqueous systems, water is unavoidable but detrimental to triplet excitons, primarily through oxygen quenching and water-induced matrix relaxation. In this study, a strategy of microphase separation is proposed to achieve water-enhanced RTP with dynamic reversible behavior. A high-transparency (>85%) polymer is prepared by incorporating poly(ethylene glycol) (PEG) into hydrophobic poly(meth)acrylates backbones, with embedded luminophores. Upon...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -160,7 +320,7 @@
     },
     {
       "title": "Fostering EBP Throughout Hawaii's Nursing Community",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243504/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243504/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Evidence-based practice (EBP) is critical for high-quality, patient-centered care, yet a large proportion of nurses practicing in Hawaii report having no EBP training. The Hawaii State Center for Nursing promotes EBP across the nursing profession to strengthen care quality and improve health outcomes for the community. This article details the Center's approaches to ensure that EBP reaches the entire nursing workforce pipeline-from students and recent graduates to seasoned clinicians, clinical...",
       "pubDate": "2026-12-27T11:00:00.000Z",
       "institutions": [
@@ -176,7 +336,7 @@
     },
     {
       "title": "Developmentally timed regulation of noggin transcription by β-catenin and Groucho co-regulators during Xenopus gastrulation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243185/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243185/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227174912&v=2.20.2",
       "description": "In Xenopus embryos, Noggin is a secreted BMP antagonist expressed in the Spemann organizer and enriched in the dorsal marginal zone (DMZ). It is synthesized and secreted into the lateral mesoderm, where it directly binds BMP4 and inhibits BMP4/Smad1 signaling, thereby restricting the expansion of the ventral marginal zone (VMZ). Consistent with this role, ectopic expression of Noggin induces a secondary body axis by blocking BMP4 signaling in the VMZ. Therefore, precise spatiotemporal regulation...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -193,7 +353,7 @@
     },
     {
       "title": "Social and ethical challenges for third-party reproduction procedures in Asian regions: a questionnaire-based task force analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242507/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242507/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: This study combines empirical data with current literature to offer policy suggestions, such as aligning legal structures, fostering culturally attuned public education, and creating strong registries and support networks. Tackling these complex issues is critical to securing fair and ethically sound family-building pathways for AYA cancer survivors across Asia.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -211,7 +371,7 @@
     },
     {
       "title": "Stress-coping-affect profiles and health-related quality of life after breast cancer surgery: a latent profile analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242457/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242457/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Early postoperative psychosocial responses formed distinct stress-coping-affect configurations linked to multidimensional HRQoL.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -227,7 +387,7 @@
     },
     {
       "title": "Optical-Computational Synergy in Open-Top Backscattering Microscopy Enables Label-Free Imaging of Intercellular Networks and Organelle Dynamics",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242186/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242186/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227174912&v=2.20.2",
       "description": "Label-free detection of tunneling nanotubes (TNTs), filopodia, and organelle dynamics presents a fundamental optical challenge due to the steep decay of scattering cross-sections at the Mie-to-Rayleigh transition boundary. Conventional label-free techniques offer limited contrast, whereas interferometric methods achieve high sensitivity. Here, we present LION-OBS, an open-top backscattering microscopy platform that records the scattered intensity of these structures against a dark background. By...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -244,7 +404,7 @@
     },
     {
       "title": "Precision Robotic Anatomical Segmentectomy 5 Using a Transfissural Glissonean Approach With Sequential Indocyanine Green Negative Staining (With Video)",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243427/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243427/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: The integration of a transfissural Glissonean approach with sequential ICG fluorescence imaging enables precise and safe robotic anatomical resection of segment 5. This technique may enhance the accuracy of minimally invasive anatomical liver resection.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -260,7 +420,7 @@
     },
     {
       "title": "Phase-inversion-assisted nanostructure engineering of bacterial cellulose/gelatin nanoporous separators for facilitated Zn<sup>2+</sup> transport in aqueous zinc-ion batteries",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243391/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243391/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Sustainable separators that enhance Zn^(2+) transport and suppress dendrite growth are highly desirable for aqueous zinc-ion batteries (AZIBs). However, conventional separators exhibit poor ion-flux regulation, limited dendrite inhibition, and low biodegradability. Herein, a biodegradable bacterial cellulose (BC)/gelatin nanocomposite separator is reported that combines efficient Zn^(2+) transport with a regulated nanoporous architecture, enabling homogeneous ion distribution and stable...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -279,7 +439,7 @@
     },
     {
       "title": "Long-Term Maintenance of Lamina Cribrosa Reversal and Structural Progression in Open-Angle Glaucoma: A 10-Year Follow-Up Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243163/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243163/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Maintenance of LC curvature reversal after IOP reduction was independently associated with slower long-term RNFL thinning in POAG, together with stable long-term IOP control, although the association of smaller IOP fluctuation with slower RNFL thinning may reflect treatment escalation in faster-progressing eyes. Whether the LC structural response to IOP reduction adds clinically actionable information on the long-term course of glaucoma remains to be determined.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -295,7 +455,7 @@
     },
     {
       "title": "Association between Hypertension Stages and Risk of Abdominal Aortic Aneurysm in Elderly: A Nationwide Population-Based Cohort Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243115/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243115/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Higher blood pressure categories were associated with an increased risk of incident AAA diagnosis in adults aged ≥75 years. Although single-visit blood pressure measurements, claims-based outcome ascertainment, and residual confounding limit causal interpretation, these findings highlight the potential relevance of blood pressure status in AAA risk assessment among elderly individuals.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -311,7 +471,7 @@
     },
     {
       "title": "A state-based model of claustral coordination: Temporal dynamics, information content, and testable links to subjective episodes",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243058/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243058/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Does the claustrum, which coordinates cortical networks, also take part in constituting subjective experience? This review synthesizes animal circuit and behavioral studies with human neuroimaging, single-neuron, and clinical findings at three levels of claim: cortical coordination, encoding of experience-related information, and constitutive participation in experience. Current evidence supports selective transformation of cortical input, maintenance of states carrying memory-cue, value, and...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -327,7 +487,7 @@
     },
     {
       "title": "Codevelopment of grit facets and life satisfaction in adolescence: Disentangling between- and within-person dynamics",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242941/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242941/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Despite substantial evidence linking grit to psychological well-being, longitudinal research examining their facet-specific between- and within-person dynamics across adolescence remains limited. The present study aimed to address this gap by investigating reciprocal associations between the two facets of grit (i.e., consistency of interest and perseverance of effort) and life satisfaction in a nationally representative sample of Korean adolescents. Six annual waves of self-report data (N =...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -343,7 +503,7 @@
     },
     {
       "title": "Cortical thinning associated with prolonged duration of untreated illness and its relationships with treatment outcomes in patients with panic disorder",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242912/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242912/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Our study showed that patients in the long-DUI group had lower regional CT than those in the short-DUI group. The exploratory associations with subsequent outcome require replication.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -360,11 +520,10 @@
     },
     {
       "title": "Postoperative accuracy after computer-assisted mandibular reconstruction: reference values and associated factors in a multicenter cohort",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242820/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242820/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Percentile-based reference values provide a framework for benchmarking postoperative bony accuracy. Defect characteristics, reconstruction timing, and fixation method were associated with accuracy. Further studies should determine the clinical relevance of these reference values in relation to functional, aesthetic, and patient-reported outcomes.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
-        "IBS",
         "SNU"
       ],
       "pmid": "43242820",
@@ -377,7 +536,7 @@
     },
     {
       "title": "Molecular transformation and persistence of dissolved organic matter across leachate ages during full-scale treatment",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242812/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242812/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Leachates differ in dissolved organic matter (DOM) composition and biodegradability, yet how these differences relate to DOM transformation and persistence during biological-membrane treatment remains unclear. We tracked DOM through three full-scale plants treating young (weeks), medium-age (5-10 years), and old (25-30 years) leachates using ultrahigh-resolution Fourier transform ion cyclotron resonance mass spectrometry, paired mass distance analysis, and metagenomics. Regulating-reservoir...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -394,7 +553,7 @@
     },
     {
       "title": "Reconstructing Ion Transport Topology in Thick Graphite Electrodes via Ionic Percolation Bridging",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242783/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242783/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Thick graphite anodes are indispensable for high-volumetric-energy-density lithium-ion batteries, yet they intrinsically suffer from severe through-thickness ionic transport limitations. Structural tortuosity and pore constriction at inter-particle contacts amplify concentration polarization during fast charging, triggering localized Li plating and rapid capacity fade. Here, we propose an ionic percolation bridging (IPB) strategy to reconstruct electrode-scale ionic connectivity via a...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -412,7 +571,7 @@
     },
     {
       "title": "Global Longitudinal Strain and Cardiovascular Outcomes Following Acute Myocardial Infarction With Preserved Ejection Fraction",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242654/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242654/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Lower GLS was associated with higher all-cause mortality in patients with AMI and preserved LVEF. Given the limited number of events, these findings are exploratory and require validation in larger multicenter cohorts.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -430,7 +589,7 @@
     },
     {
       "title": "Atrial Fibrillation Associated With Atrial Septal Defect: A 'White Elephant'?",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242529/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242529/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "No abstract",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -446,7 +605,7 @@
     },
     {
       "title": "Deep Learning-Based Single-View Echocardiographic Analysis for Prediction of Left Ventricular Outflow Tract Gradient Elevation After Transcatheter Aortic Valve Replacement",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242528/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242528/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: DLi-LVOTO derived from pre-TAVR TTE using an HCM-trained DL model was independently associated with subsequent Doppler-defined LVOT gradient elevation. The persistence and clinical significance of these gradients remain to be established.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -462,7 +621,7 @@
     },
     {
       "title": "Real-World Outcomes of the HeartMate 3 Left Ventricular Assist Device: A Nationwide Korean Post-Market Surveillance Registry",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242527/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242527/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: In this nationally regulated Korean registry, HM3 therapy was associated with favorable safety and effectiveness outcomes. As Korea-specific real-world data have been limited to date, these observational findings provide complementary evidence to existing Western registries.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -478,7 +637,7 @@
     },
     {
       "title": "Travel Distance, Institutional Volume, and Outcomes in Congenital Heart Disease Care: A Nationwide Korean Cohort",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242526/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242526/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Within the current Korean referral system, travel distance was not associated with mortality after adjustment, whereas non-high-volume care was associated with higher mortality. These findings support maintaining referral pathways and specialized high-volume surgical care capacity, including regional capacity where feasible.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -495,7 +654,7 @@
     },
     {
       "title": "MRI-Based Brain Volumetric Correlates of Vasomotor Symptom Severity in Korean Midlife Women",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242437/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242437/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: These findings are hypothesis-generating and require independent replication using high-resolution MRI, objective VMS assessment, and longitudinal follow-up.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -512,7 +671,7 @@
     },
     {
       "title": "Predicting Bipolar I Disorder With Machine Learning: Integrating Prefrontal Cortex Haemodynamic Activity, Emotion Elicited Executive Function Performance, and Trait Urgency and Impulsivity in a Neuropsychological Experimental Model",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242423/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242423/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Notwithstanding the limitations, we demonstrated multidimensional data derived from a psychological experiment, and with the use of a non-invasive, low participant-burden neuroimaging headset, we can achieve optimal classification accuracy and precision. If further evaluated, similar lower cost models can reduce barriers to implementation in supporting BD diagnosis.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -528,7 +687,7 @@
     },
     {
       "title": "Anteroposterior and Posteroanterior Knee Radiographs Reveal Systematically Different Joint Space Configuration and Coronal Subluxation Correction After Opening-Wedge High Tibial Osteotomy",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242417/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242417/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: AP and PA radiographs show systematic quantitative differences in osteoarthritic joint configuration: PA views show larger MPTA and smaller mJSW, whereas AP views reveal more pronounced coronal tibiofemoral subluxation. MOWHTO significantly reduces subluxation, with magnitude and responsiveness influenced by radiographic view.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -544,7 +703,7 @@
     },
     {
       "title": "Editorial: Bridging the Translation Gap: Recurring Thematic Article Tracks for Tissue Engineering Part C: Methods",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242407/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242407/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "No abstract",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -561,7 +720,7 @@
     },
     {
       "title": "Association of Cognitive and Brain Reserve Proxies With High Cognitive Performance in Older Adults From South Korea",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242395/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242395/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Our results highlight the complexity of the proxies related to reserve in HPOA from diverse populations and the limitations of current approaches to their measurement.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -577,7 +736,7 @@
     },
     {
       "title": "Is Alveolar Ridge Preservation Effective Even in Multiple Extraction Sites? A Retrospective Cohort Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242353/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242353/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: In multiple adjacent extraction sites, alveolar ridge preservation was not associated with a statistically significant difference in implant survival or annual peri-implant marginal bone loss compared with spontaneous healing but was associated with lower odds of subsequent bone augmentation, particularly vertical augmentation. However, these findings should be interpreted cautiously given the retrospective design and potential residual confounding.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -593,7 +752,7 @@
     },
     {
       "title": "Deepfake Tailoring in Health Communication: Visual Self-Representation, Narrative Perspective, and AI Literacy",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242218/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242218/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Deepfake technologies enable a novel form of message tailoring in which recipients can encounter AI-generated representations of themselves as message sources. Using a lab experiment (N = 102), this study tested how visual self-representation (self vs. dissimilar other) and narrative perspective (first-person vs. third-person) combine to influence perceived message effectiveness (PME), and whether their effects depend on audiences' AI literacy. Both visual self-representation and first-person...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -609,7 +768,7 @@
     },
     {
       "title": "Engineering highly active enzymes with a transformer-based deep learning",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243260/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1ZyzHXV_xuJMd_mA0Sq1F0U-jUGJIU2JUAtLtKea9s3vCCDMAg&fc=20250822201839&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243260/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1ZyzHXV_xuJMd_mA0Sq1F0U-jUGJIU2JUAtLtKea9s3vCCDMAg&fc=20250822201839&ff=20261227174912&v=2.20.2",
       "description": "The growing demand in enzyme engineering underscores the critical need for computational tools capable of predicting activity-enhancing amino acid mutations. While conventional unsupervised evolutionary models utilize protein fitness landscapes to infer activity-enhancing variants, their capacity to identify high-activity variants (HAVs) remains limited. Here, we show a transformer-based deep learning framework that integrates evolutionary principles to systematically identify HAV candidates....",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -625,7 +784,7 @@
     },
     {
       "title": "DeCoBase: Real-Time Data Readout in DNA Storage System via Decoding-Coupled Basecalling",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242749/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1ZyzHXV_xuJMd_mA0Sq1F0U-jUGJIU2JUAtLtKea9s3vCCDMAg&fc=20250822201839&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242749/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1ZyzHXV_xuJMd_mA0Sq1F0U-jUGJIU2JUAtLtKea9s3vCCDMAg&fc=20250822201839&ff=20261227174912&v=2.20.2",
       "description": "MOTIVATION: To transition deoxyribonucleic acid (DNA) data storage from a conceptual cold-storage archive to a broadly applicable technology, in which data are accessed repeatedly, establishing rapid and low-cost data access has emerged as an essential requirement. Illumina sequencing is widely adopted for large-scale archiving owing to its low error rate and high throughput, but readout is bottlenecked by post-run batch processing for analysis and decoding, while real-time adaptation is...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -642,7 +801,7 @@
     },
     {
       "title": "Molecular insight into pectin-gut microbiota-metabolites interactions: How the molecular structure of pectins from broccoli, carrot and pumpkin modulate gut microbial fermentability",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243415/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243415/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "Pectin-mediated gut microbial modulation is strongly dependent on its molecular structure, yet how molecular conformation determines gut fermentability remains poorly understood. Herein, broccoli, carrot and pumpkin pectins were characterized, and POLYS models were used to help interpret their morphology observed by atomic force microscopy. Results showed that broccoli pectin, abundant in arabinose (19.78 mol%) and galactose (22.28 mol%), possessed the largest gyration radius (Rg, 9.19 nm) and...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -658,7 +817,7 @@
     },
     {
       "title": "Structure-property relationships of chitosan polyampholyte: antiscaling performance and polyion complexation mechanisms investigated by 2D-COS synchrotron FTIR spectroscopy",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243403/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243403/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "This study examined the mechanisms underlying polyion complex formation in chitosan polyampholytes (Chi-PAs) using two-dimensional correlation spectroscopy (2D-COS) based on synchrotron Fourier-transform infrared (FTIR) spectroscopy. The structures were also characterized using comprehensive characterization techniques, including SEM, ATR-FTIR, synchrotron XPS, conductivity titration, and zeta potential measurements. Additionally, a quantitative analysis of the contributions of hydrogen bonding...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -674,7 +833,7 @@
     },
     {
       "title": "Comparative analysis of the biological activities and therapeutic potential of structurally modified glycosaminoglycans in ischemic stroke",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243379/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243379/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "Chemical sulfation of glycosaminoglycans (GAGs) confers therapeutic potential through diverse biological activities, including anticoagulant activity. Sulfated GAGs with reduced anticoagulant activity may serve as useful probes for identifying protein targets responsible for their anti-inflammatory effects. However, the structural requirements for maintaining anti-inflammatory activity while reducing anticoagulant activity remain unclear. We comprehensively assessed the anticoagulant, neurite...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -691,7 +850,7 @@
     },
     {
       "title": "Social health, intersectionality and health disparities in rare dementias: a scoping review protocol",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243326/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243326/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "INTRODUCTION: Rare dementias, including frontotemporal dementia, Lewy body dementia and vascular dementia, present unique and often unmet social health needs across different healthcare systems. These disparities are further compounded by the absence of person-centred, needs-based care approaches tailored to the specific challenges of rare dementias. Despite growing research, there is no comprehensive synthesis examining how social health disparities intersect in rare dementias across countries....",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -708,7 +867,7 @@
     },
     {
       "title": "Additive Benefits of Semaglutide for open-AngLe glaucoma: an Opportunity for Neuroprotection (ABSALON) - study protocol for a randomised, double-masked, placebo-controlled trial",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243323/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243323/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "INTRODUCTION: Primary open-angle glaucoma (POAG) is a chronic progressive neurodegenerative disease characterised by the gradual dysfunction and loss of retinal ganglion cells, ultimately resulting in irreversible vision loss. Although lowering intraocular pressure (IOP) remains the cornerstone of glaucoma management, many patients continue to experience disease progression despite well-controlled IOP, highlighting an unmet need for adjunctive neuroprotective and neuroenhancement strategies....",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -725,7 +884,7 @@
     },
     {
       "title": "Point-of-care high-sensitivity troponin testing in the emergency department in chest pain patients to assess myocardial infarction for timely discharge (CERMIT): protocol paper for a randomised effectiveness trial",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243293/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243293/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "INTRODUCTION: Recent point-of-care (POC) high-sensitivity cardiac troponin (hs-cTn) testing technology in patients with chest pain in the emergency department (ED), suspected of an acute coronary syndrome (ACS), may allow for a shorter test turnaround time compared with current diagnostic algorithms, including repeated central laboratory hs-cTn testing. This may decrease the length of stay (LOS) for patients with chest pain and relieve ED crowding. Analytical and diagnostic performance has been...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -741,7 +900,7 @@
     },
     {
       "title": "Retinal vessel narrowing with preserved dilation capacity in primary open-angle glaucoma",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243237/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243237/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "Although intraocular pressure is the primary modifiable risk factor for primary open-angle glaucoma (POAG), the vascular theory of glaucoma proposes that impaired ocular perfusion and vascular abnormalities contribute to optic nerve damage. Retinal vessels are consistently narrower in POAG, but whether this reflects altered basal tone or impaired vascular reactivity remains unclear. We compared static retinal vessel diameters and flicker-induced dilation in 110 individuals with POAG and 216...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -758,7 +917,7 @@
     },
     {
       "title": "The redox threshold hypothesis in autoimmune thyroid disease: Implications for selective hydroxyl radical scavenging by molecular hydrogen",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243176/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243176/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "Autoimmune thyroid diseases (AITDs), including Graves' disease and Hashimoto's thyroiditis, differ in clinical presentation and share immunological and redox disturbances. The thyroid requires hydrogen peroxide (H₂O₂) for hormone biosynthesis, while excess or mislocalized H₂O₂ may contribute to oxidative injury. Here, we summarize the conceptual framework that views AITDs as redox threshold disorders. We examine the hypothesis that locally generated hydroxyl radicals (•OH) amplify thyroid tissue...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -774,7 +933,7 @@
     },
     {
       "title": "CaMKII in neuropsychiatric disorders: linking human genetics, synaptic dysfunction, and neuronal state plasticity",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243129/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243129/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "Calcium/calmodulin-dependent protein kinase II (CaMKII) links calcium signaling to synaptic plasticity and cognition. This review examines its role in neuropsychiatric disorders, integrating human genetics, mouse models, and activity-dependent changes in neuronal maturation state. In humans, pathogenic variants in CAMK2A and CAMK2B cause neurodevelopmental disorders with intellectual disability, and a recent large-scale exome study implicated CAMK2A in autism, whereas evidence for schizophrenia...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -791,7 +950,7 @@
     },
     {
       "title": "Association of craniotomy with outcomes in patients with acute epidural hematoma: A nationwide trauma registry study in Japan",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243065/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243065/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Craniotomy was significantly associated with lower in-hospital mortality in patients with large AEDHs. The association was stronger among patients with lower GCS scores and those without severe extracranial injury. These findings support current guideline recommendations for surgical evacuation and suggest that treatment decisions should be further individualized according to neurological severity and the burden of extracranial injury.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -807,7 +966,7 @@
     },
     {
       "title": "Synthetic chalcones induce apoptosis and DNA damage-associated signaling in high-grade serous ovarian cancer",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242952/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242952/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "High-grade serous ovarian cancer (HGSOC) is characterized by high relapse rates and the rapid development of resistance to platinum-based chemotherapy, highlighting the need for novel therapeutic strategies that effectively induce cancer cell death. Here, we synthesized and functionally characterized a panel of 14 synthetic chalcone derivatives to identify compounds with potent anti-cancer activity in HGSOC. Through systematic in vitro screening, we identified three para-nitro-substituted...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -824,7 +983,7 @@
     },
     {
       "title": "Long-Term Safety and Efficacy of Taletrectinib in Japanese Patients with ROS1 + NSCLC: Results from a Phase I Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242872/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242872/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: With extended follow-up, taletrectinib demonstrated a manageable safety profile and durable long-term efficacy, supporting its continued use and the potential to provide sustained clinical benefit in patients with advanced ROS1 + NSCLC (NCT02675491).",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -840,11 +999,10 @@
     },
     {
       "title": "Multimodal associations of autistic symptoms with retinal thickness and white matter microstructure in schizophrenia",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242818/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242818/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: The retinal associations were exploratory and did not survive FDR correction. The tract-profile analyses identified potentially informative patterns; however, their inferential robustness was limited by GAMM model sensitivity and residual autocorrelation. Larger longitudinal studies are needed to establish reproducibility, symptom specificity, and clinical significance.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
-        "IBS",
         "Korea University"
       ],
       "pmid": "43242818",
@@ -857,7 +1015,7 @@
     },
     {
       "title": "Differential recovery trajectories of emergency otolaryngologic conditions across the COVID-19 pandemic: A nine-year longitudinal study from an urban emergency center",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242790/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242790/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Most infectious and traumatic conditions showed a gradual yet incomplete recovery, while laryngitis uniquely exhibited a distinct, transient post-restriction surge surpassing the pre-pandemic baseline. Conversely, SSNHL and nasal bone fractures remained persistently suppressed. These findings reveal heterogeneous, condition-specific recovery trajectories in emergency presentation volumes, plausibly reflecting a combination of community disease burden, altered healthcare-seeking...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -873,7 +1031,7 @@
     },
     {
       "title": "The N-terminal region promotes dimerization and enhances, but is not essential for, the kinase activity of C-terminally truncated heme-regulated inhibitor 2 from the fission yeast Schizosaccharomyces pombe",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242539/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242539/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "Heme-regulated inhibitor (HRI) phosphorylates eIF2α to arrest translation under stress. The fission yeast Schizosaccharomyces pombe encodes two HRI paralogs, but how spHRI2 is activated and regulated by heme remains unclear. Phylogenetic analysis placed the two paralogs in a single clade sister to the sampled vertebrate HRIs, and AF-3 models showed that spHRI2, like human HRI, positions its N-terminal domain reproducibly against the kinase domain. Mass photometry at 50 nM showed that...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -889,7 +1047,7 @@
     },
     {
       "title": "Effect of Adjunctive Acetylcholinesterase Inhibitor Therapy on Mortality in Sepsis and Septic Shock: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242537/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242537/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=12guA9dSu1tGGvNP7mhhDa45fpbWpGPzILFj69wJJFdG48xkuI&fc=20250822205125&ff=20261227174912&v=2.20.2",
       "description": "BackgroundThe clinical effect of adjunctive acetylcholinesterase inhibitor therapy in sepsis remains uncertain. This systematic review and meta-analysis evaluated whether acetylcholinesterase inhibitors improve mortality or other clinical outcomes in adults with sepsis or septic shock.MethodsWe searched MEDLINE, Embase, and CENTRAL through February 23, 2026. Randomized controlled trials (RCTs) comparing adjunctive acetylcholinesterase inhibitors with standard care in adults with sepsis or septic...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -905,7 +1063,7 @@
     },
     {
       "title": "Structural and Mechanistic Basis for a Noncanonical Baeyer-Villiger Monooxygenase in Alchivemycin Biosynthesis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243484/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243484/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Alchivemycin A is a polyketide antitumor agent whose essential pharmacophore is the unprecedented heterocyclic 2H-tetrahydro-4,6-dioxo-1,2-oxazine (TDO) ring system. TDO ring is constructed by AvmO1, a noncanonical Baeyer-Villiger monooxygenase (BVMO) that catalyzes a remarkable oxygen insertion into an amide bond to form TDO ring system, a transformation unattainable by any other known enzymes or chemical synthesis. Despite this distinctive activity, the structural basis and catalytic mechanism...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -921,7 +1079,7 @@
     },
     {
       "title": "Targeted Photodegradation of Misfolded Proteins via Self-Photosensitization With Molecularly Produced Light",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243483/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243483/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Misfolded proteins are tightly associated with various neurodegenerative diseases, and removing these misfolded proteins is one of the actively pursued approaches for seeking therapeutics. In this study, we demonstrated that molecularly generated light (\"molecular light\") from ADLumin-5 enables self-photosensitization, promoting the photo-oxidation and degradation of misfolded proteins, including amyloid-β (Aβ), tau, α-synuclein, and TDP-43 in vitro. We validated the oxidation and degradation...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -937,7 +1095,7 @@
     },
     {
       "title": "Surgical Treatment Options for Isolated Medial Compartment Knee Osteoarthritis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243477/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243477/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "» Medial compartment knee osteoarthritis (OA) remains a common and clinically consequential condition, particularly in high-demand, middle-aged patients who fall into the treatment gap between conservative care and total knee arthroplasty (TKA). » Contemporary medial opening-wedge high tibial osteotomy provides durable joint preservation in younger, active patients with varus alignment, with lower long-term conversion to TKA than closing-wedge osteotomy and better return to impact sports than...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -953,7 +1111,7 @@
     },
     {
       "title": "Bioeconomic modeling and economic valuation of black soldier fly, Hermetia illucens (Diptera: Stratiomyidae) traits under a tropical production system",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243472/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243472/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Production of larvae from the black soldier fly (BSF, Hermetia illucens) is emerging as an alternative source of protein in animal and aquaculture feeds by recycling diverse organic wastes in the Global South, where demand for sustainable and non-food-competing protein substitutes for animal feed is rapidly increasing. Despite growing adoption in tropical regions, economic values (EVs) of biological traits remain unquantified. We developed a deterministic bioeconomic model of a Ugandan...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -969,7 +1127,7 @@
     },
     {
       "title": "Development and application of ultrasound biosynthetic nanobubble contrast agents in urography",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243469/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243469/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: PEG-BNBs are simple to extract, cost-effective, and biologically safe. PEG-BNBs have demonstrated good imaging effects in the tested VUR models. Compared to SonoVue, PEG-BNBs showed better imaging stability and longer imaging duration for VUR, facilitating the identification of subtle VUR. PEG-BNBs are potentially viable contrast agents for contrast-enhanced voiding urosonography.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -985,7 +1143,7 @@
     },
     {
       "title": "Aging off the grid: selective age-dependent neuronal vulnerability in the entorhinal cortex",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243450/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243450/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "In a recent study, Cao and colleagues identified an age-associated reduction in Bglap3-positive entorhinal cortex neurons and showed that suppressing this population disrupts grid-cell coding in young mice. Their findings link molecular identity to circuit function, opening new questions about the mechanisms supporting navigational resilience during aging.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1001,7 +1159,7 @@
     },
     {
       "title": "Corrigendum to \"Golden-star nanoparticles as adjuvant effectively promotes immune response to foot-and-mouth disease virus-like particles vaccine\" [Vaccine 36(45) (2018) 6752-6760]",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243442/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243442/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "No abstract",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1017,7 +1175,7 @@
     },
     {
       "title": "Achieving Postoperative No Evidence of Disease Status Through Conversion Surgery: A Critical Factor for Survival in Patients With Stage IV Gastric Cancer",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243426/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243426/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: In selected stage IV GC patients undergoing CS, postoperative NED status was associated with longer OS. ypN+ and major pathological response provided additional postoperative prognostic information.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1033,7 +1191,7 @@
     },
     {
       "title": "Protonation-regulated chitosan-magnetite microneedles for glucose-responsive insulin transport",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243413/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243413/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Polysaccharide microneedles must remain rigid during insertion but recover sufficient hydration and chain mobility to regulate macromolecular transport after application. We addressed this trade-off by assembling chitosan-associated magnetite composite particles into microneedle arrays and stabilizing the matrix through sodium tripolyphosphate-mediated ionic crosslinking. The chitosan phase provided protonation-dependent swelling, while magnetite incorporation improved tensile properties...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1049,7 +1207,7 @@
     },
     {
       "title": "Multi-omics analysis reveals conserved amylosome responses in Ruminococcus bromii across starch substrates differing in structure",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243401/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243401/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Ruminococcus bromii (R. bromii) is a keystone primary degrader of type II resistant starch (RS2), yet how starch structure shapes its degradation behavior and amylosome response remains insufficiently understood. In our current study, potato (PS) and high-amylose maize (HAMS) starches in native, digested, and autoclaved forms were fermented by R. bromii ATCC 51896. The resulting fermenta were analyzed using multiscale structural characterization, and the bacterial cells were analyzed by...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1065,7 +1223,7 @@
     },
     {
       "title": "A novel protein-retaining SSIIIa allele enhances resistant starch with limited grain quality trade-offs in rice",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243399/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243399/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Soluble starch synthase IIIa (SSIIIa) elongates amylopectin long branch-chains. Its deficiency can alter amylopectin structure and increase resistant starch (RS) content in rice, but often severely deteriorates grain quality. Here, we identified a grain gelatinization-sensitive mutant NM8 carrying a novel SSIIIa allele, IVS7 + 5G > A, from a rice mutant library. This allele caused aberrant splicing, generating a 39-nucleotide deletion in mRNA and a 13-amino-acid loss within the GT5 catalytic...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1081,7 +1239,7 @@
     },
     {
       "title": "Marine sulfated glycans inhibit the binding of Borrelia burgdorferi adhesins to heparin/GAGs",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243392/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243392/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Recognition of host glycosaminoglycans (GAGs) is critical for the adhesion and colonization of Borrelia burgdorferi, but the structural requirements for these interactions remain incompletely understood. Using surface plasmon resonance (SPR), we characterized the heparin-binding properties of three B. burgdorferi adhesins: Bgp, DbpA-B31, and DbpB-B31. All three adhesins bound directly to heparin, with equilibrium dissociation constants (K(D)) of 2.18, 88.4, and 36.4 nM, respectively. Subsequent...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1097,7 +1255,7 @@
     },
     {
       "title": "Pore size gradient and column coupling in size exclusion chromatography",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243350/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243350/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "BACKGROUND: Size exclusion chromatography (SEC) is one of the most widely used techniques for the separation and characterization of macromolecules based on their hydrodynamic size. Despite its conceptual simplicity, conventional SEC theory relies predominantly on equilibrium partitioning models, which adequately describe retention behavior but provide only limited insight into peak formation, dispersion, and the effects of structural heterogeneity of the stationary phase. Recent developments in...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1113,7 +1271,7 @@
     },
     {
       "title": "Simultaneous determination of 41 per- and polyfluoroalkyl substances in atmospheric deposition by solid-phase extraction coupled with UPLC-MS/MS",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243349/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243349/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Atmospheric dry and wet deposition are key pathways for transporting per- and polyfluoroalkyl substances (PFAS) to terrestrial and aquatic environments; however, analytical methods simultaneously covering aqueous and particulate phases remain limited. Herein, a sensitive solid-phase extraction (SPE)-UPLC-MS/MS method was developed for the simultaneous determination of 41 PFAS in atmospheric deposition. Aqueous samples (500 mL) were adjusted to pH 6-8, enriched on weak anion exchange cartridges,...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1129,7 +1287,7 @@
     },
     {
       "title": "A cross-instrument intensity correction approach for metabolomics data integration",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243346/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243346/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Multi-center metabolomics studies are essential for screening and discovering disease biomarkers. However, non-biological factors, such as instrumental response drift, batch effects, and matrix interference, hinder data integration across platforms, masking true biological differences and introducing false-positive or false-negative bias in differential metabolite screening. Here, we propose a cross-instrument intensity correction data integration approach for metabolomics (CIICM), which...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1145,7 +1303,7 @@
     },
     {
       "title": "Cascade-activated fluorescent probe for imaging of inflammatory bowel disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243345/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243345/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Inflammatory bowel disease (IBD) is an autoimmune disease primarily characterized by chronic intestinal inflammation, it seriously affects patients' quality of life and increases the risk of complications. Compared with traditional imaging, fluorescence (FL) imaging can reveal the occurrence and development process of inflammation at the molecular level and provide crucial information for IBD. Cascade-activated molecular probes initiate signals under the tandem responses of multiple biomarkers,...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1161,7 +1319,7 @@
     },
     {
       "title": "Short-term risk of major adverse cardiac and cerebrovascular events following herpes zoster: a self-controlled case series study in China",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243334/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243334/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Herpes zoster was associated with a significantly increased short-term risk of MACCE in this Chinese population particularly during the first 2 weeks after diagnosis and among patients with neuropathic pain. These findings support enhanced clinical vigilance during the post-herpetic period and underscore the potential dual benefit of herpes zoster vaccination in preventing both infection and subsequent vascular complications.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1177,7 +1335,7 @@
     },
     {
       "title": "Emotional trust and intention to use non-clinical PrEP delivery models among MSM in Yunnan Province, China: a cross-sectional structural and person-centred analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243320/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243320/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: In this cross-sectional sample of MSM in Yunnan Province, emotional trust was strongly associated with the intention to use non-clinical PrEP delivery models. These findings are hypothesis-generating and suggest that trust-related factors may warrant consideration in service design; longitudinal and intervention studies are needed to determine whether these associations translate into actual PrEP uptake and whether they generalise beyond this purposively recruited sample.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1193,7 +1351,7 @@
     },
     {
       "title": "Comparison of benefit and risk between generic and brand antiplatelet drugs in patients with non-cardioembolic ischaemic stroke: a retrospective cohort study using MID-NET in Japan",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243301/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243301/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: No significant differences were observed in the risk of recurrent ischaemic stroke and bleeding events between generic and brand antiplatelet drugs. Real-world evidence from the present study could contribute to alleviate public concerns about benefit and risk of generic drugs, thereby promoting their use as cost-effective options in the healthcare system.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1209,7 +1367,7 @@
     },
     {
       "title": "Ecological momentary assessment of eating behaviour, physical activity and sleep in children and adolescents: implications for population health monitoring - a scoping review protocol",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243298/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243298/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "INTRODUCTION: Health-related behaviours such as eating behaviour, physical activity and sleep are key determinants of obesity risk in children and adolescents. Ecological momentary assessment (EMA) has emerged as a real-time data collection approach that reduces recall bias and captures within-person variability in naturalistic settings. Previous reviews have examined EMA methods and applications in young populations, providing relevant insights into the methodological applications and potential...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1225,7 +1383,7 @@
     },
     {
       "title": "Nature-based interventions for psychological wellbeing in Amsterdam South-East: a study protocol for a randomised controlled trial",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243294/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243294/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "INTRODUCTION: Urbanisation is growing worldwide, creating specific public health challenges and disproportionately affecting disadvantaged groups. Nature-based solutions are increasingly called for to tackle these urban health challenges. Nature exposure has been linked to a range of mental, physical and social health benefits, contributing to the growing popularity of nature-based interventions (NBIs). Such interventions engage people in nature-based experiences with the specific intention of...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1241,7 +1399,7 @@
     },
     {
       "title": "Automated performance feedback to improve hospital discharge letter timeliness: protocol for a cluster randomised controlled trial (FIAQ-LS)",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243289/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243289/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "INTRODUCTION: Timely and complete hospital discharge letters are essential for continuity of care and patient safety. In France, national monitoring of discharge letter quality relies on small retrospective samples (approximately 80 records per hospital per year), which provide insufficient granularity for ward-level feedback. The FIAQ-LS trial evaluates an automated method that continuously produces exhaustive, ward-level discharge letter quality indicators directly from electronic health...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1257,7 +1415,7 @@
     },
     {
       "title": "Evaluating Medicaid policy on silver diamine fluoride use to improve paediatric oral health: a protocol for a retrospective mixed-methods cohort study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243287/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243287/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "INTRODUCTION: Dental caries is the most common preventable disease affecting children in the United States. Those from lower-income families with Medicaid insurance experience disproportionately higher rates of untreated caries. Silver diamine fluoride (SDF) is a treatment that prevents caries progression through antibacterial properties and remineralising teeth. This treatment is covered by some state Medicaid programmes with varying policy restrictions that may affect uptake.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1273,7 +1431,7 @@
     },
     {
       "title": "PROBIOTICS FOR THE MANAGEMENT OF FOOD HYPERSENSITIVITY IN CHILDREN AND ADOLESCENTS: A SYSTEMATIC REVIEW OF RANDOMIZED CONTROLLED TRIALS",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243267/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243267/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Specific probiotics, particularly LGG, may provide benefits in the management of pediatric food allergy, especially CMPA. However, these findings should not be generalized to non-immune-mediated food intolerances, for which sufficient evidence was not identified. Furthermore, substantial heterogeneity and the limited certainty of evidence for most outcomes preclude definitive recommendations for routine clinical use, highlighting the need for further rigorous RCTs with long-term...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1289,7 +1447,7 @@
     },
     {
       "title": "Age-Specific Changes in Respiratory Pathogen Detection and Co-detection among Children and Adolescents: Surveillance during and post COVID-19 period",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243263/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243263/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Respiratory pathogen detection differed substantially between 2022 and 2023-2025 under evolving surveillance practices, with marked age-specific and temporal heterogeneity. Significant differences in pathogen detection and co-detection rates were observed across age groups. These findings highlight the need for integrated, age-specific pediatric surveillance and prevention strategies.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1305,7 +1463,7 @@
     },
     {
       "title": "Yishenqutong Granules for Moderate-to-Severe Cancer-Induced Bone Pain: A Randomized Double-Blind Trial with Exploratory Gut Microbiome Analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243256/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243256/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Full-dose YSQT improved pain response, pain intensity, and BTcP versus the low-dose comparator without demonstrating an opioid-sparing effect or new safety concerns. Microbiome findings were exploratory and require validation.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1321,7 +1479,7 @@
     },
     {
       "title": "Oral administration of a self-assembled biodegradable β-hydroxybutyrate nano-prodrug protects against cisplatin-induced acute kidney injury",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243253/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243253/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Kidney diseases represent a major global burden, creating an urgent need for effective therapeutic strategies to prevent and treat renal injury. β-Hydroxybutyric acid (BHB), an endogenous ketone body with potent anti-inflammatory and cytoprotective activities, has emerged as a promising therapeutic metabolite for kidney protection. However, its therapeutic efficacy is limited by rapid systemic clearance and the need for frequent administration. Here, we developed a biodegradable oral...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1337,7 +1495,7 @@
     },
     {
       "title": "Vagal and microbiota-associated mechanisms contribute to the cognitive and neuroimmune effects of transcutaneous auricular vagus nerve stimulation in vascular cognitive impairment",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243252/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243252/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: taVNS improved cognitive performance in tBCCAO rats, accompanied by changes in gut microbial composition, SCFA metabolism, peripheral immune responses and hippocampal neuroinflammation. Findings from vagotomy, faecal microbiota transplantation and targeted SCFA supplementation further supported the involvement of vagal signalling and microbiota-associated mechanisms in these effects. Integrative analyses identified potential links between gut microbiota, SCFA metabolism and cognitive...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1353,7 +1511,7 @@
     },
     {
       "title": "Effects on depressive symptoms of methamphetamine use interventions among people in methadone treatment who use methamphetamine",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243244/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243244/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Meth use interventions may reduce depressive symptoms. The high-intensity intervention better reduced depressive symptoms than the low-intensity intervention. Greater reduction was observed among people who fully adhered to the adaptive intervention, emphasizing the importance of attendance. The observed effect of the intensive adaptive intervention was small in ITT analysis; tailoring or integrating mental health-focused elements may enhance benefits of such interventions for...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1369,7 +1527,7 @@
     },
     {
       "title": "Complex pragmatic trials: A model extension with simulation to account for nesting and partial cross-classification",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243239/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243239/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: The proposed model extension provides a framework for representing complex combinations of nesting and partial cross-classification in pragmatic trials. This approach can be used to support simulation-based power estimation and analysis planning in similar designs, including applications outside clinical settings (e.g., students within classrooms and schools) and can be adapted to accommodate other complex study structures.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1385,7 +1543,7 @@
     },
     {
       "title": "Time-resolved persistence of Cu- and Pb-bearing nanoparticles in acidic and alkaline soils following sewage sludge application",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243232/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243232/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Land application of sewage sludge introduces Cu- and Pb-bearing nanoparticles (NPs) into agricultural soils, but whether their persistence depends on loading or soil is unclear. We incubated acidic (pH 4.8) and alkaline (pH 7.7) soils for 60 days with sludge at 5%, 20%, and 50% (w/w), alongside an unamended control. Tetrasodium pyrophosphate (TSPP)- and Milli-Q water-extractable fractions were analyzed by single-particle ICP-MS to determine particle size, particle number concentration (PNC),...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1401,7 +1559,7 @@
     },
     {
       "title": "Mapping the Potential Health Risks Associated with the Resistome in Agricultural Soils of Northeast China",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243231/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243231/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "The agricultural soil resistome is of growing concern for the threat it poses to human health. Northeast China is a major grain-producing region, but the spatial patterns of resistome-related health risks in this region and their relationships with geographical factors are still unclear. We characterized the community structure of the agricultural soil resistome in Northeast China across 203 agricultural fields sampled in July and August from 2021 to 2023, and conducted qualitative and...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1417,7 +1575,7 @@
     },
     {
       "title": "Beyond \"available upon reasonable request\": time for structured data availability statements",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243227/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243227/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Journals should require structured data availability statements and verify their completeness. The aim is not to require unrestricted data sharing, but to make clear what \"available\" actually means.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1433,7 +1591,7 @@
     },
     {
       "title": "Monoterpene indole alkaloids from the bark of Corynanthe macroceras and their anti-renal fibrosis activities",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243222/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243222/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Phytochemical investigation of the bark of Corynanthe macroceras afforded 28 monoterpene indole alkaloids (MIAs), including five previously undescribed compounds (1-5) and 23 known analogues (6-28). The structures of compounds 1-5 were assigned by spectroscopic analyses and ECD calculations. All isolates were evaluated for their anti-renal fibrotic activity in advanced glycation end products (AGEs)-stimulated HK-2 cells using fibronectin (FN) expression as a marker. At 10 μM, 17 compounds...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1449,7 +1607,7 @@
     },
     {
       "title": "Optimization of extraction, structural characterization, immunomodulatory and antioxidant activities of fucoidan from Laminaria japonica",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243221/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243221/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Immunity is the essential defense of human health, and natural immunomodulatory polysaccharides have attracted wide attention. In this study, single-factor experiments combined with response surface methodology (RSM) were used to optimize the hot water extraction process of fucoidan from Laminaria japonica, with an optimal extraction yield of 14.24% under the final conditions. Four fucoidan fractions were separated by gradient ethanol precipitation and DEAE cellulose column chromatography. In...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1465,7 +1623,7 @@
     },
     {
       "title": "YTHDF1 enhances pancreatic cancer malignancy by regulating tumor-intrinsic growth and immune modulation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243213/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243213/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Pancreatic ductal adenocarcinoma (PDAC) is a highly malignant and treatment-resistant disease. The RNA-binding protein YTHDF1 plays a crucial role in various tumors, but its comprehensive effect in PDAC has not been fully characterized. In this study, YTHDF1 expression was elevated in PDAC and was associated with poor survival. Multiple functional experiments in PDAC demonstrated that ablation of YTHDF1 inhibited proliferation, invasion, and migration, whereas YTHDF1 overexpression enhanced...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1481,7 +1639,7 @@
     },
     {
       "title": "Genome-resolved resistome architecture and layered virulence strategy of an XDR Vibrio parahaemolyticus from shrimp aquaculture in the Mekong Delta, Vietnam",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243210/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243210/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: VP18 lacks AHPND-causing pirABVp genes, yet achieves high host mortality through independent virulence mechanisms while harbouring a chromosomally entrenched XDR resistome invisible to PCR- or short-read-based surveillance, underscoring the need for genome-resolved Vibrio surveillance.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1497,7 +1655,7 @@
     },
     {
       "title": "The apicoplast phosphate translocator (APT) from Toxoplasma gondii transports the precursors for isoprenoid synthesis (IPP and DMAPP) in vitro indicating a new potential role of this transporter",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243194/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243194/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Apicomplexan parasites including Toxoplasma gondii possess a non-photosynthetic plastid, the apicoplast, which harbors a partial glycolysis and the DOXP pathway. Substrates for both pathways are triose phosphates that are imported into apicoplasts by the apicoplast phosphate translocator (APT). It is not known how the two products of the DOXP pathway, isopentenyl diphosphate (IPP) and dimethylallyl diphosphate (DMAPP) are exported to the cytosol. To analyze whether the APT is responsible for the...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1513,7 +1671,7 @@
     },
     {
       "title": "Broadening the functional bacterial niche accelerates in situ petroleum hydrocarbon degradation by optimizing the colonization space",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243182/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243182/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Spatial heterogeneity within biopiles may constrain microbial colonization and total petroleum hydrocarbon (TPH) removal, but the relationships between operating conditions and microbial community organization remain poorly understood. This 90-day pilot-scale case comparison comprised four static biopiles (0.4 - 1.0 m) and one 1.0 m biopile turned every 10 days (HT), with one pile per configuration. Physicochemical monitoring, community profiling, ecological modeling, and genome-scale metabolic...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1529,7 +1687,7 @@
     },
     {
       "title": "Linking microbial community structure and predicted metabolic functions to biohydrogen yield from brewer's spent grain subjected to different pretreatments",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243180/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243180/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Brewer's spent grain (BSG) is a lignocellulosic residue with considerable potential for biohydrogen production, although pretreatment can simultaneously improve substrate accessibility and impose selective pressures on fermentative microbial communities. This study compared microbial community structure, predicted metabolic functions, and H(2) production during fermentation of BSG prepared through steam-explosion protocols (SE, 10, 15, and 20 bar) or a thermo-alkaline protocol (TA) that included...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1545,7 +1703,7 @@
     },
     {
       "title": "Early Anticoagulation and Survival After Surgical Bioprosthetic Aortic and Mitral Valve Replacement",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243174/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243174/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Early anticoagulation was associated with improved survival after bioprosthetic valve replacement, though with higher bleeding risk in AVR, but not MVR. These findings highlight the need to refine postoperative antithrombotic strategies, potentially by surgical procedure.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1561,7 +1719,7 @@
     },
     {
       "title": "Short-term Clinical Outcomes of ESD, Chemoradiotherapy, and Esophagectomy for Circumferential Superficial Esophageal Squamous Cell Carcinoma: A Multicenter Prospective Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243167/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243167/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: High curative resection rate after ESD, particularly for cEP/LPM lesions, supports consideration of extending the indication for ESD to cEP/LPM lesions up to 100 mm. However, post-ESD stricture requiring dilation remained common.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1577,7 +1735,7 @@
     },
     {
       "title": "Pregnancy Alters Glucose Fate in a Tissue-Selective Manner Associated with Cardiac and Hepatic Growth",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243148/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243148/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Pregnancy increases circulatory and metabolic demands, yet how glucose metabolism is changed in association with these adaptations is poorly understood. We tested the hypothesis that maternal organ growth is associated with selective redistribution of glucose carbon into biosynthetic pathways. Using 18-hour dietary [^(13)C(6)]-glucose tracing coupled with ion chromatography-mass spectrometry and nuclear magnetic resonance spectroscopy, we quantified protein-normalized metabolite abundance and...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1593,7 +1751,7 @@
     },
     {
       "title": "Risperidone aggravates mandibular bone loss with alterations in osteocyte clock signaling and IP3R1-associated calcium homeostasis in a schizophrenia-like model",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243140/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243140/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: In the schizophrenia-like setting, RIS disrupts the osteocyte circadian clock-IP3R1 axis, impairs Ca^(2+) coupling and induces apoptosis and bone remodeling dysfunction. Targeting REV-ERBα/BMAL1-IP3R1 may offer potential therapeutic strategies.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1609,7 +1767,7 @@
     },
     {
       "title": "Beyond the null-model critique: disease relevance, specificity and validation in lesion network mapping --- A reply to van den Heuvel and colleagues",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243133/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243133/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Recent debate surrounding lesion network mapping (LNM) underscores the critical need to separate disease relevance, cross-disorder specificity, and clinical utility. We thank van den Heuvel et al. for their methodological critique, which centers on the tendency of lesion-network and functional coupling maps to recapitulate low-dimensional normative connectome structure. Their observation raises a core challenge: this low-dimensional structure complicates inferences of disease-specific circuitry....",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1625,7 +1783,7 @@
     },
     {
       "title": "Targeted engineering of predicted C-terminal phosphorylation sites in CreA enhances amylase production in Aspergillus oryzae",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243130/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243130/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CreA-mediated carbon catabolite repression (CCR) influences the expression of genes involved in complex carbon utilization, thereby affecting the yields of industrial hydrolases such as amylases. Although various post-translational modifications are known to alter CreA activity, the role of predicted C-terminal phosphorylation sites in regulating CCR and amylase production in A. oryzae remains to be clarified. In this study, we constructed two A. oryzae strains carrying C-terminal substitutions...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1641,7 +1799,7 @@
     },
     {
       "title": "Astrocyte Structure-Function Relationships: A Synthesis Across Microscopy Modalities",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243127/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243127/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Astrocytes are abundant glial cells that regulate neural networks and brain homeostasis. Although they do not generate action potentials, they exhibit Ca²⁺ signals across multiple spatiotemporal scales, from network-wide events to microdomains within fine processes. These signals are thought to underlie many of their functions. Most of the astrocytic territory, however, consists of nanoscale processes that cannot be resolved by conventional light microscopy, leaving the relationship between...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1657,7 +1815,7 @@
     },
     {
       "title": "Physical activity and psoriasis severity: does treatment status influence the association?",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243122/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243122/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "No abstract",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1673,7 +1831,7 @@
     },
     {
       "title": "Tacrolimus/methotrexate/ruxolitinib as GVHD prophylaxis in allogeneic HCT for myelofibrosis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243118/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243118/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: The administration of rux during and after HCT is safe, feasible and associated with promising clinical outcomes. These findings support Tac/MTX/rux as a promising prophylactic approach for GVHD in MF patients undergoing HCT from well-matched donors.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1689,7 +1847,7 @@
     },
     {
       "title": "Cross-cohort validation of a blood-based host-response protein signature for tuberculosis disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243100/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243100/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Together, these findings demonstrate robust external validation of a condensed host-response protein signature capturing TB-associated inflammatory states across populations and sample collection methods. The 6- and 4-protein signatures warrant further evaluation in translational studies of non-sputum-based diagnostics for pulmonary and extrapulmonary TB.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1705,7 +1863,7 @@
     },
     {
       "title": "From steric stabilization to modulation of nano-bio interfaces: Polymer-lipid conjugates for nucleic acid delivery",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243098/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243098/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Lipid-based nanoparticles have become key delivery systems for nucleic acid therapeutics, with polymer-lipid conjugates playing a central role in controlling colloidal stability, circulation, biodistribution, and biological interactions. Polyethylene glycol (PEG) remains the benchmark shielding polymer, but concerns regarding anti-PEG antibodies, the related accelerated blood clearance, hypersensitivity reactions, and long-term polymer persistence have fueled the development of alternative...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1721,7 +1879,7 @@
     },
     {
       "title": "Molecular Heterogeneity of Spindle Cell Sarcomas with Tyrosine Kinase Rearrangement",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243094/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243094/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Importantly, fusion-positive spindle cell sarcomas are biologically heterogeneous tumors with variable morphology, methylation profiles, and clinical behavior. In this cohort, homozygous deletion of CDKN2A appears to be the major hallmark of fusion-positive spindle cell sarcomas, and is associated with biological behavior and patient prognosis.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1737,7 +1895,7 @@
     },
     {
       "title": "The screening and prioritization of bisphenol compounds in wastewater treatment plants across China: data mining and risk assessment",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243093/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243093/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "This study screened and prioritized bisphenol compounds (BPs), which generate potential risk to ecosystem and human health, from effluent of municipal and industrial wastewater treatment plants (MWWTP and IWWTP) across China during 2009-2025 using data mining and risk assessment comprehensively. The annual publication frequency of BPs increased significantly, indicating the major concern over time. 48 BPs compounds were identified from 1400 publications, of which 19 BPs with concentrations were...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1753,7 +1911,7 @@
     },
     {
       "title": "Accuracy of a Simplified Tooth-Bone-Borne Repositioning Guide Compared With a Conventional Intermediate Wafer: An Ambispective Cohort in Le Fort I Orthognathic Surgery",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243085/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243085/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: The TBB guide demonstrated clinically acceptable accuracy (≤2 mm deviation), with no statistically significant difference from conventional wafers. Fewer large discrepancies were observed with TBB, particularly in the vertical plane. Given the limited sample size, these preliminary, hypothesis-generating findings suggest a potential advantage in vertical control that warrants further investigation.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1769,7 +1927,7 @@
     },
     {
       "title": "Assessing the reliability of LLM-generated phenotype-genotype associations through external validation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243076/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243076/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: LLMs can support scalable generation of candidate phenotype-genotype associations. Performance varied substantially by relation type and was lower for SNP-level and rare disease associations, highlighting both the limitations of current genomic resources and the need for rigorous validation pipelines.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1785,7 +1943,7 @@
     },
     {
       "title": "Aging in neuromyelitis optica spectrum disorder: implications for cognition, disability and comprehensive management",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243059/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243059/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Neuromyelitis optica spectrum disorder (NMOSD) is a rare, severe autoimmune astrocytopathy predominantly affecting the optic nerves and spinal cord. While median disease onset occurs around age 40, late-onset (LO-NMOSD; ≥50 years) and very-late-onset (VLO-NMOSD; ≥65 years) NMOSD are increasingly recognized and carry a disproportionate burden of disability, comorbidity, and mortality. This review comprehensively addresses the intersection of aging, Immunosenescence, and NMOSD, examining how...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1801,7 +1959,7 @@
     },
     {
       "title": "Lipidomic markers of freshness decline in refrigerated triploid Pacific oyster (Crassostrea gigas): ether phospholipid loss and lysophospholipid accumulation separated in time",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243044/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243044/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Triploid oysters hold marketable condition through the warm season, yet their chilled-storage freshness is uncharacterized. The lipid profile was mapped by untargeted LC-MS in five individual oysters at weeks 0, 2 and 4, alongside pH, volatile basic nitrogen (VBN), GC-MS volatiles and electronic-tongue sensing. Of 911 testable species, 110 (50 increasing, 60 decreasing) tracked storage time and 17 survived false-discovery-rate correction, so the response was selective rather than global....",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1817,7 +1975,7 @@
     },
     {
       "title": "Low-voltage-driven electrochemiluminescence imaging biosensor arrays with self-calibration for multi-sample detection of aflatoxin B1",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243034/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243034/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Aflatoxin B1 (AFB1) is a highly carcinogenic biotoxin that threatens food safety and public health even at trace levels. Conventional test strips often suffer from insufficient sensitivity and matrix interference, hindering accurate parallel analysis of multiple food samples. Electrochemiluminescence (ECL) imaging arrays are promising for sensitive detection, yet conventional ECL imaging arrays with bipolar or single-electrode configurations require high driving voltages, causing undesirable...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1833,7 +1991,7 @@
     },
     {
       "title": "Ternary Magnetic Covalent Organic Framework Composite-Based Magnetic Solid-Phase Extraction Coupled with Gas Chromatography-Mass Spectrometry for Simultaneous Determination of Trace Phthalate Esters in Water and Meat samples",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243025/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243025/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Phthalate Esters (PAEs) are ubiquitous endocrine disruptors widely detected in environmental and food matrices. Conventional analytical methods and binary covalent organic frameworks (COFs) adsorbents suffer from excessive solvent consumption, weak anti-matrix interference capability, and insufficient adsorption performance toward structurally diverse PAEs. Herein, a novel ternary copolymerized Fe₃O₄@TAPB-DMTP-TFTA-COF composite possessing abundant and diverse active sites was rationally...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1849,7 +2007,7 @@
     },
     {
       "title": "Phylogenomic and phenotypic characterization of zoonotic H3N8 avian influenza viruses harboring H9N2-derived internal genes in China, 2022",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243014/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243014/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Seven H3N8 subtype avian influenza viruses were isolated from chickens in the Yangtze River Delta of China between April and May 2022, the approximate time of the world's first two human infection cases. To phylogenetically characterize these H3N8 isolates, we performed a genome-wide molecular analysis based on global influenza sequences available in GISAID database. The chicken H3N8 viruses clustered closely with the human H3N8 strains across all eight gene segments. Their surface HA and NA...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1865,7 +2023,7 @@
     },
     {
       "title": "Genome-wide association and functional characterization identify candidate regulatory variants associated with embryonic mortality in Wenchang chickens",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243011/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243011/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Embryonic mortality is an important factor affecting reproductive efficiency in chickens. However, its genetic architecture remains poorly understood. This study aimed to identify and functionally prioritize genomic variants associated with embryonic mortality rate (EMR) in Wenchang chickens using a maternal-genotype approach. Reproductive phenotypes, including egg production rate (EPR), fertilization rate (FR), and EMR, were recorded for 1,864 hens across three evaluation cycles. After quality...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1881,7 +2039,7 @@
     },
     {
       "title": "Climate-driven shifts in wild waterfowl abundance are projected to increase winter avian influenza risk for US poultry",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242993/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242993/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Highly pathogenic avian influenza (HPAI) continues to threaten poultry production, wildlife health, and global biosecurity, and since 2022 it has affected more than 200 million birds in the United States. Wild waterfowl are the natural reservoir of avian influenza viruses, yet how climate-driven changes in their abundance could affect poultry outbreaks remains unclear. To address this knowledge gap, we related the seasonal relative abundance of 29 Anatidae species with at least one HPAI...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1897,7 +2055,7 @@
     },
     {
       "title": "Multi-media contaminant transport modeling in subsurface water-soil systems: A case study of uranium",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242987/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242987/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Numerical models are critical for assessing the environmental migration of radionuclides from nuclear facilities. Uranium mobility is largely dependent on its valence state, and spent fuel also contains fission products, plutonium and minor actinides. Oxidation of spent UO(2) accelerates nuclide leaching and migration. This study established a refined nuclide migration model for soil and groundwater via hydrogeochemical simulation and dynamic column tests. Multiple environmental conditions,...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1913,7 +2071,7 @@
     },
     {
       "title": "Medicinal plant-derived nanovesicles from Zanthoxylum nitidum attenuate acute lung injury and modulate early profibrotic responses",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242984/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242984/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: ZNVs attenuated LPS-induced ALI in mice, accompanied by reduced pulmonary inflammation and improved alveolar barrier function. Findings from complementary cell-based experiments also suggest that ZNVs modulate macrophage responses and attenuate early profibrotic changes. This study provides new insights into the pharmacological potential of medicinal plant-derived nanovesicles for inflammatory pulmonary diseases.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1929,7 +2087,7 @@
     },
     {
       "title": "Gaze spontaneously partitions visual space during non-spatial memory search",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242972/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242972/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Efficient retrieval requires locating the appropriate information in memory, yet how this internal search is directed remains largely unknown. We hypothesized that non-spatial memory search recruits the same attentional-orienting mechanisms used to explore the external physical space, but deployed internally. If this is the case, we reasoned, then we might observe a spontaneous orienting of gaze toward distinct portions of the visual space, when people retrieve different concepts from memory....",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1945,7 +2103,7 @@
     },
     {
       "title": "The impact of mountain photovoltaic power stations on the drought resistance capacity of mountain landscape vegetation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242964/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242964/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Mountain photovoltaic (PV) development is increasingly recognized as a strategic approach to harmonizing renewable energy expansion with land resource optimization. However, its ecohydrological implications for vegetation resilience in moutain regions remain insufficiently understood. Focusing on 23 mountain PV stations in Shijiazhuang, China, this study integrated Sentinel-2 derived Normalized Difference Vegetation Index (NDVI) and Kernel Normalized Difference Vegetation Index (KNDVI) with the...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1961,7 +2119,7 @@
     },
     {
       "title": "Pyroligneous acid for saline-alkaline soils amelioration: Current understanding and future perspectives",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242960/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242960/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "The reclamation of large tracts of salt-affected soils worldwide for use as reserve cropland is of vital strategic importance. However, saline-alkaline soils are subjected to dual saline and alkaline stresses coupled with complex environmental conditions, and remain extremely recalcitrant to amelioration. Pyroligneous acid (PA), a novel biomass-derived product rich in organic acids and other bioactive compounds, was demonstrated to regulate soil pH, improve soil nutrient status, and activate...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1977,7 +2135,7 @@
     },
     {
       "title": "Magnolol-based metal-phenolic nanobombs potentiate activation of pyroptosis and cGAS-STING pathway for synergistic immunochemotherapy",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242957/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242957/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "The standard treatment regimen for non-small cell lung cancer (NSCLC) consists of platinum-based chemotherapy in combination with immune checkpoint inhibitors. Nevertheless, prevalent intrinsic resistance to cisplatin (CDDP), together with suboptimal immunotherapy driven by the \"cold tumor\" microenvironment, limits objective response rates. Metal-polyphenol networks (MPNs) facilitate the concurrent encapsulation and synergistic delivery of diverse active components through metal-polyphenol...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -1993,7 +2151,7 @@
     },
     {
       "title": "Information, loss framing, and spillovers in pay-for-performance: Experimental evidence from health workers in Nigeria",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242933/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242933/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "We report on an experiment that isolates key components of pay-for-performance contracts: the effect of financial incentives beyond priming; spillovers from incomplete contracts; and the persistence of incentive effects after contracts end. First conducting a lab-in-the-field experiment with 1359 maternity care workers in Nigeria, we prime them with a checklist of salient clinical actions and randomize them within 690 facilities to receive either no incentives, rewards, or penalties tied to care...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2009,7 +2167,7 @@
     },
     {
       "title": "PM2.5 exposure exacerbates HDM-induced asthma via the cGAS-STING-PD-L1 axis in neutrophils",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242919/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242919/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "The lungs represent the primary target organ upon ambient fine particulate matter (PM2.5) exposure. PM2.5 exposure is a well-recognized risk factor for neutrophil-dominant asthma, yet the mechanisms driving PM2.5-induced asthma exacerbations remain poorly understood. Herein, single-cell RNA sequencing (scRNA-seq) of lung tissues from PM2.5-challenged asthmatic mice identified a neutrophil population with elevated PD-L1 expression. Single-cell transcriptomics further pointed to STAT1 and NF-κB...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2025,7 +2183,7 @@
     },
     {
       "title": "Music-sequencing principles as a probe of sadness regulation in major depressive disorder: subjective affect and eeg power spectral density evidence",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242903/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242903/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: ISO and compensatory sequencing are associated with different temporal patterns of sadness regulation, without clear differences in broader affective outcomes. Distinct prefrontal oscillatory responses suggest that the two sequences may involve different cognitive and affective processes in patients with MDD.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2041,7 +2199,7 @@
     },
     {
       "title": "Large-scale assessment of animal-to-human drug translation using natural language processing: a retrospective meta-research study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242897/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242897/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "BACKGROUND: Better understanding the factors associated with successful animal-to-human drug translation can improve preclinical research and make drug development more efficient. Previous studies have focused on specific diseases or manually curated datasets. This limits large-scale assessment of translational success and associated factors. Here, we aimed to develop a natural language processing (NLP) pipeline to link preclinical and clinical evidence at scale, quantify drug translation, and...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2057,7 +2215,7 @@
     },
     {
       "title": "Direct QD-labeled Fab on magnetic nanoparticles for single-wash smartphone-based miroestrol immunofluorescence assay",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242893/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242893/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Pueraria candollei(P. candollei) is used in commercial health products, but efficient quality control methods remain limited. Here, we report a modified immunofluorescence assay to detect miroestrol (ME), a phytoestrogen unique to P. candollei. Amino-functionalized magnetic nanoparticles (MNPs/SiO(2)/NH(2)) serve as solid supports, with ME covalently immobilized via a Mannich reaction, eliminating the need for microplate coating and minimizing washing steps. Fab antibodies are employed for ME...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2073,7 +2231,7 @@
     },
     {
       "title": "Optimizing pooling ratios for pooled Xpert Ultra testing in tuberculosis case detection: evidence from a community-based cross-sectional survey in southwestern China",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242890/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242890/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSION: Pooled Xpert Ultra testing enhances TB case detection in community-based ACF, maintaining high diagnostic efficiency with minimal missed cases and potential resource savings. Model-based optimization of pooling ratios, tailored to diverse epidemiological and economic settings, provides a practical framework to improve ACF efficiency.",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2089,7 +2247,7 @@
     },
     {
       "title": "Lnc6524 restrains ferroptosis in hyperoxia-aggravated sepsis-associated lung injury by sequestering CELF1 to stabilize Gpx4 mRNA",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242882/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242882/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Sepsis-associated acute lung injury (SALI) contributes substantially to adverse outcomes and death among critically ill patients. Although supplemental oxygen is indispensable for correcting hypoxemia, prolonged hyperoxic exposure can exacerbate lung injury, yet the molecular mechanisms linking hyperoxia to ferroptotic susceptibility in SALI remain incompletely understood. Here, we identified Lnc6524 as a sense-overlapping long non-coding RNA located at the glutathione peroxidase 4 (Gpx4) locus...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2105,7 +2263,7 @@
     },
     {
       "title": "Clinical and biochemical characterization of NPL deficiency",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242874/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242874/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227174912&v=2.20.2",
       "description": "Sialurias form a group of inherited metabolic disorders with genetic defects in sialic acid metabolism and comprise free sialic acid storage disorder, French type sialuria, and the more recently described N-acetylneuraminate pyruvate lyase (NPL) deficiency, which is caused by bi-allelic variants in the encoding gene NPL. In view of the limited number of reported cases and the unclear role of NPL in human physiology, the clinical and biochemical spectrum of NPL deficiency yet remains unclear....",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2120,136 +2278,8 @@
       "conclusion": null
     },
     {
-      "title": "Spatio-temporal patterns in incidence of sporadic Creutzfeldt-Jakob Disease in Germany: Evidence from an analysis of surveillance data from 2006 to 2025",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242869/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "At the start of 2025, a high number of sporadic Creutzfeldt-Jakob Disease (sCJD) diagnoses were made in the same region of Germany within a short period of time. This raised the question if such limited periods of increased localized diagnoses are common and if they are indicators of systematic long-term trends. We present and analyse newly compiled data on sCJD diagnoses in Germany over two decades, from 2006 to 2025. Based on spatio-temporal analyses we investigate trends in sCJD diagnoses on...",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242869",
-      "subjectArea": "Multidisciplinary",
-      "confidence": 0.5,
-      "journal": null,
-      "objective": null,
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "SUMOylation-dependent degradation of ZEB1 suppresses pancreatic cancer progression and chemoresistance",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242855/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "Pancreatic cancer is a highly aggressive malignancy with limited therapeutic options. ZEB1 is a key driver of pancreatic cancer progression and chemoresistance, yet its posttranslational regulation remains largely unknown. Here, we show that SUMOylation promotes ZEB1 degradation and thereby suppresses pancreatic cancer progression and chemoresistance. Mechanistically, lysine 348 was identified as the principal SUMOylation site responsible for ZEB1 destabilization. Furthermore, PIAS2α directly...",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242855",
-      "subjectArea": "Cancer Research",
-      "confidence": 0.8,
-      "journal": null,
-      "objective": null,
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "Daily associations between loneliness and subjective memory lapses in older adulthood: Results from the Einstein Aging study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242851/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "Loneliness and subjective cognitive function are thought to be dynamically and reciprocally linked, yet little is known about how these processes unfold in daily life. Loneliness is a recognized risk factor for cognitive decline and dementia, and subjective cognition, particularly retrospective memory (RM; past information) and prospective memory (PM; future intentions), may serve as early indicators of emotional and cognitive health. However, whether loneliness and everyday memory lapses relate...",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242851",
-      "subjectArea": "Neuroscience",
-      "confidence": 0.8,
-      "journal": null,
-      "objective": null,
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "Type I interferon signature identifies increased long-term risk of flares and thrombotic events in systemic lupus erythematosus and primary antiphospholipid syndrome: a 10-year follow-up study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242847/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "CONCLUSIONS: In patients with SLE and/or APS, a high baseline IFN signature, but not high NET release, is associated with the development of future flares. Our findings underscore the importance of these immunological disturbances in the disease course of SLE and APS.",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242847",
-      "subjectArea": "Biomedical",
-      "confidence": 0.8,
-      "journal": "nature",
-      "objective": null,
-      "significance": null,
-      "conclusion": "In patients with SLE and/or APS, a high baseline IFN signature, but not high NET release, is associated with the development of future flares. Our findings underscore the importance of these immunological disturbances in the disease course of SLE and APS"
-    },
-    {
-      "title": "Metformin alleviates placental senescence to prevent early-onset preeclampsia involving the NAMPT-NAD<sup>+</sup>-SIRT1 axis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242845/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "INTRODUCTION: Early-onset preeclampsia (EOPE) is a life-threatening pregnancy complication originating from placental dysfunction, which exhibits features of placental accelerated senescence, along with imbalance in nicotinamide adenine dinucleotide (NAD^(+)) metabolism. Metformin (Met) has been reported to possess potential anti-senescence properties through the regulation of NAD^(+) homeostasis in aging-related diseases. Given that Met can reduce the risk of PE, the aim of this study is to...",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242845",
-      "subjectArea": "Multidisciplinary",
-      "confidence": 0.5,
-      "journal": null,
-      "objective": "of this study is to",
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "Targeted exposome profiling of multi-class emerging contaminants in serum of middle-aged and older adults: Seasonal variability and longitudinal patterns",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242844/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "Exposure to emerging contaminants (ECs) may increase the risk of adverse health outcomes in middle-aged and older adults. However, longitudinal biomonitoring data for this vulnerable population remain limited. Based on a prospective panel study of 120 middle-aged and older adults with up to seven repeated visits between 2013 and 2015, we analyzed 556 serum samples of 102 ECs across seven chemical classes. 47 ECs were detected in more than 50% of samples, including 28 detected in all samples. The...",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242844",
-      "subjectArea": "Multidisciplinary",
-      "confidence": 0.5,
-      "journal": null,
-      "objective": "556 serum samples of 102 ECs across seven chemical classes",
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "Cynaroside of maize root exudate mediates enrichment of phthalate degraders in rhizosphere to facilitate phthalate removal",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242831/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "The recruitment and enrichment of pollutant-degraders in rhizosphere driven by plant root exudates accelerate pollutant removal, while the active components and underlying mechanisms remain poorly understood. This study efforted to clarify the functional root exudate components and reveal their regulation mechanisms on enrichment of phthalate (PAE)-degrading rhizobacteria to facilitate PAE removal. A synthetic consortium SynCom-4 consisting of Paenarthrobacter sp., Mycobacterium sp., Rhizobium...",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242831",
-      "subjectArea": "Multidisciplinary",
-      "confidence": 0.5,
-      "journal": null,
-      "objective": null,
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "Silica nanoparticle exposure mobilizes mitochondrial DNA and biases STING output toward NF-κB to drive pulmonary fibrosis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242827/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1HyCEy3kccvK7zE0-AQi3b_3KChicv5K_t8YL3UITyEWtrEgUY&fc=20250822210237&ff=20261227094328&v=2.20.2",
-      "description": "Airborne nanoscale synthetic amorphous silica (SiNP) clears slowly from alveoli, yet the stimulator of interferon genes (STING) branch driving NLRP3-mediated injury remains unresolved. To trace the upstream ligand and effector lineage, we paired in vitro MH-S macrophage and intratracheal mouse SiNP models with 35666 single-cell and 423673 spatial transcriptomes. We found that compared with controls, SiNP depolarized mitochondria, depleted intra-mitochondrial DNA, and elevated cytosolic...",
-      "pubDate": "2026-12-26T11:00:00.000Z",
-      "institutions": [
-        "IBS"
-      ],
-      "pmid": "43242827",
-      "subjectArea": "Multidisciplinary",
-      "confidence": 0.5,
-      "journal": "cell",
-      "objective": null,
-      "significance": null,
-      "conclusion": null
-    },
-    {
       "title": "Integrating Lipid Phenotypes and the Triglyceride-Glucose Index for ASCVD Risk Assessment",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242531/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=16ywSWzIPvPjkjZL5IOJ6EoFrfLJCBZcYAq0zId87nG-u18olu&fc=20250824200857&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242531/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=16ywSWzIPvPjkjZL5IOJ6EoFrfLJCBZcYAq0zId87nG-u18olu&fc=20250824200857&ff=20261227174912&v=2.20.2",
       "description": "No abstract",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2265,7 +2295,7 @@
     },
     {
       "title": "Generative artificial intelligence in Nursing Simulation: From Application to Evidence and Governance",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243336/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=14wpWf7MA3AKQSRGSBGZnJWuy_XngRdzPRoKvgHBVI3A4IsM3D&fc=20250824201035&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243336/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=14wpWf7MA3AKQSRGSBGZnJWuy_XngRdzPRoKvgHBVI3A4IsM3D&fc=20250824201035&ff=20261227174912&v=2.20.2",
       "description": "No abstract",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2281,7 +2311,7 @@
     },
     {
       "title": "Electronic Reconstruction and Morphological Evolution in Se-MoCo LDH With a Proposed Core-Shell-Like Architecture for Quasi-Solid-State Supercapacitors",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242787/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=14wpWf7MA3AKQSRGSBGZnJWuy_XngRdzPRoKvgHBVI3A4IsM3D&fc=20250824201035&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242787/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=14wpWf7MA3AKQSRGSBGZnJWuy_XngRdzPRoKvgHBVI3A4IsM3D&fc=20250824201035&ff=20261227174912&v=2.20.2",
       "description": "Layered double hydroxides (LDHs) have emerged as promising electrode materials for supercapacitors owing to their unique layered structures and abundant redox-active sites. Herein, we investigate the Se-induced morphological evolution of two-dimensional MoCo LDH nanosheets into a hierarchical dendritic structure with a proposed core-shell-like architecture. DFT and KPFM analyses link optimized selenium (Se) incorporation to a modulated electronic structure and a highly negative surface potential...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2297,7 +2327,7 @@
     },
     {
       "title": "What are the quality, engagement and misinformation characteristics of IgA nephropathy-related short videos on Chinese social media (Bilibili, Kwai and Douyin)? A cross-sectional content analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43243308/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lIZdG7__acDiOnILwc1UJFv1EU2tzCDqwphAfr3PZolpno9sb&fc=20250824201059&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243308/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lIZdG7__acDiOnILwc1UJFv1EU2tzCDqwphAfr3PZolpno9sb&fc=20250824201059&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Educational-quality measures and observed interaction counts were not consistently aligned across platforms and uploader categories. While platforms like Douyin offer high observed interaction counts, they often lack actionability. Clinical expertise does not always ensure accuracy, as evidenced by misinformation among physician-creators; however, the absence of identified misinformation among the 43 Douyin videos analysed is compatible with statistical chance and should not be...",
       "pubDate": "2026-12-26T11:00:00.000Z",
       "institutions": [
@@ -2313,7 +2343,7 @@
     },
     {
       "title": "Interconnected Cathode-Anode Redox Chemistry Accelerates Cathode Degradation in Aqueous Zinc Batteries",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242005/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242005/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227174912&v=2.20.2",
       "description": "Vanadium dissolution is a major challenge limiting the cycling stability of vanadium oxide-based aqueous zinc-ion batteries (AZIBs). Once released, dissolved vanadium species can migrate to the Zn anode and participate in interelectrode reactions. However, whether direct Zn-V reactions alter the shared electrolyte chemistry and, in turn, contribute to further cathode degradation remains unclear. Here, we investigate this overlooked degradation pathway in Zn‖V(2)O(5)·nH(2)O (VOH) cells by...",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2332,7 +2362,7 @@
     },
     {
       "title": "Foveated Vision System Inspired by Midget and Parasol Pathways of Retinal Hierarchy for Priority-Driven AI Computing",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242001/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242001/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1lGTpA7S74whuNVC_kQy0F4ncgCxeB9B9U0hbi6Wldiv2cIgV2&fc=20250822163126&ff=20261227174912&v=2.20.2",
       "description": "Artificial intelligence (AI) for mobile robotics should achieve high perceptual accuracy under stringent constraints on computational resources. However, conventional image sensors that uniformly sample the data across the entire field-of-view generate a large volume of redundant visual information that imposes a substantial burden on downstream AI computing. Here, we present a foveated vision system for priority-driven AI computing by emulating the hierarchical organization of the human retina....",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2352,7 +2382,7 @@
     },
     {
       "title": "Selective Surface Passivation Enables Stable Yet Adaptive Covalent Network Polymers",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242083/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242083/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Covalent adaptable networks (CANs), enabled by dynamic covalent chemistry (DCvC), have shown great promise in bridging the gap between the mechanical robustness of thermosets and the facile recyclability of thermoplastics. While polyimine CANs are distinguished by their ready accessibility, rapid bond exchange and excellent processability, their broader application is limited by the inherent hydrolytic vulnerability of imine bonds, which makes them lack high resistance to moisture and acid....",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2369,7 +2399,7 @@
     },
     {
       "title": "Human Bone Marrow-on-a-Chip for Sustained High-Yield Multilineage Hematopoiesis and Continuous Physiologic Egress",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43242037/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43242037/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Replicating the human bone marrow niche in vitro is necessary to understand the mechanisms governing hematopoiesis. Current bone marrow-on-a-chip models are limited by polydimethylsiloxane (PDMS)-related small-molecule absorption, complex external pumping, low throughput, and reliance on enzymatic digestion, precluding longitudinal tracking of output. To address these limitations, we developed the Scaffold-based System for Universal Niche (SSUN) chip, a monolithic, 3D-printable platform...",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2385,7 +2415,7 @@
     },
     {
       "title": "Extreme Localization Via a Singular Edge Mode in an Asymmetric Linkage System",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43241989/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43241989/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Mechanical localized modes generally retain exponentially decaying tails, whereas confinement to a single structural unit is difficult to achieve without resonators, flat-band lattices or topological design. To address this need, an asymmetric linkage system is introduced in which geometry tunes a boundary mode from finite localization to its extreme limit. Each cell comprises two unequal rigid bars connected by a torsional spring and is described by one generalized coordinate. Linearization and...",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2401,7 +2431,7 @@
     },
     {
       "title": "Physiological and quantitative CT characteristics of reduced DLCO phenotypes defined by VA and KCO",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43241946/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43241946/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: Among patients with reduced DLCO, VA was predominantly associated with spirometric and volume-related features, whereas reduced KCO was reproducibly associated with greater emphysema burden. Quantitative CT, particularly LAA%, provided complementary structural information beyond VA.",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2417,7 +2447,7 @@
     },
     {
       "title": "Outcomes Following Pulmonary Resection in Oligometastatic Non-Small Cell Lung Cancer: A Meta-Analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43241769/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43241769/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "CONCLUSIONS: In patients with OMD-NSCLC, pulmonary resection was associated with acceptable perioperative outcomes and potential long-term survival benefits. Although these findings suggest a possible role for surgical management within a multidisciplinary treatment framework, careful patient selection and prospective validation are warranted.",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2434,7 +2464,7 @@
     },
     {
       "title": "Untargeted metabolite profiling and chemometric analysis of Sargassum tenerrimum extracts via UPLC-QTOF-MS: unveiling anti-inflammatory potential using in silico, in vitro, and in vivo models",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43241746/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43241746/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227174912&v=2.20.2",
       "description": "Sargassum tenerrimum (ST) is a marine alga with potent pharmacological activities, with limited information on bioactive metabolites. The current study determines the metabolite profile of ethyl acetate, ethanol, and methanol ST extracts to investigate potential therapeutic effects. UPLC-MS/MS-based metabolomic analysis tentatively identified 76 bioactive compounds in ST extracts, with the majority reported for the first time. Chemometric analysis demonstrated that ethyl acetate fraction...",
       "pubDate": "2026-12-25T11:00:00.000Z",
       "institutions": [
@@ -2444,39 +2474,6 @@
       "subjectArea": "Multidisciplinary",
       "confidence": 0.5,
       "journal": null,
-      "objective": null,
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "Molecular-level analysis of serum IgG repertoires in COVID-19-vaccinated people with cystic fibrosis identifies abundant convergent antibodies",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43241730/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
-      "description": "People with cystic fibrosis (pwCF) are at increased risk of severe disease after respiratory viral infection, including influenza and respiratory syncytial virus, and were therefore given priority for COVID-19 vaccination. Epidemiological data have revealed a lower incidence of SARS-CoV-2 infection and a reduced fatality rate among pwCF than in the general population, possibly from stringent infection control and early protective behaviors. Adequate binding and neutralization titers after...",
-      "pubDate": "2026-12-25T11:00:00.000Z",
-      "institutions": [
-        "Korea University",
-        "SNU"
-      ],
-      "pmid": "43241730",
-      "subjectArea": "Multidisciplinary",
-      "confidence": 0.5,
-      "journal": null,
-      "objective": null,
-      "significance": null,
-      "conclusion": null
-    },
-    {
-      "title": "Fabrication of directed luminal microvessels using acoustophoretic sacrificial space patterning",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43241675/?utm_source=Other&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1bo4uOs-bB_ZLOeoRMDuMyKrqOCTTJrR8i4c8aBDtpAcbJ09ch&fc=20250822163228&ff=20261227094328&v=2.20.2",
-      "description": "Rapid formation of perfusable microvascular networks remains a central challenge in in vitro tissue models, as endothelial lumenization often requires prolonged matrix remodeling that can impair tissue viability. Here, we present an acoustophoretic strategy that can integrate endothelial cell alignment with tunable sacrificial space patterning to accelerate microvessel formation. Thermoresponsive gelatin beads were acoustically co-patterned with endothelial cells in fibrin hydrogels and...",
-      "pubDate": "2026-12-25T11:00:00.000Z",
-      "institutions": [
-        "SNU"
-      ],
-      "pmid": "43241675",
-      "subjectArea": "Multidisciplinary",
-      "confidence": 0.5,
-      "journal": "cell",
       "objective": null,
       "significance": null,
       "conclusion": null
