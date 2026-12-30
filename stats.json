@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-29T15:53:51.154Z",
+  "lastUpdate": "2026-12-30T00:20:11.636Z",
   "totalItems": 150,
-  "totalArchived": 153806,
-  "newPapersAdded": 0,
+  "totalArchived": 154001,
+  "newPapersAdded": 195,
   "institutionBreakdown": {
-    "KAIST": 11,
-    "SNU": 75,
+    "KAIST": 19,
+    "SNU": 31,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 3,
-    "Korea University": 45,
-    "IBS": 37,
-    "UNIST": 0,
-    "Hanyang University": 4,
-    "KIST": 0,
-    "GIST": 3,
-    "Kyung Hee University": 7,
-    "Pusan National University": 1
+    "POSTECH": 4,
+    "Korea University": 9,
+    "IBS": 100,
+    "UNIST": 1,
+    "Hanyang University": 1,
+    "KIST": 2,
+    "GIST": 4,
+    "Kyung Hee University": 3,
+    "Pusan National University": 2
   },
   "subjectAreaBreakdown": {
-    "Neuroscience": 6,
-    "Cancer Research": 11,
-    "Multidisciplinary": 89,
-    "Biomedical": 32,
-    "Materials Science": 7,
-    "Computer Science": 5
+    "Multidisciplinary": 68,
+    "Biomedical": 40,
+    "Materials Science": 8,
+    "Neuroscience": 17,
+    "Cancer Research": 16,
+    "Computer Science": 1
   },
-  "multiInstitutional": 29,
+  "multiInstitutional": 19,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,12 +44,12 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Parallel structural and amyloid pathways linking depressive symptoms to memory decline in non-demented older adults",
-    "date": "2026-12-28T11:00:00.000Z",
+    "title": "Computationally Designed, Vapor-Phase Peptide-Imprinted Polymer as an Antibody-Free Synthetic Receptor for Tetrodotoxin",
+    "date": "2026-12-29T11:00:00.000Z",
     "institutions": [
-      "GIST",
       "IBS",
       "KAIST",
+      "KIST",
       "SNU"
     ]
   }
