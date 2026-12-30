@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-30T00:20:11.636Z",
+  "lastUpdate": "2026-12-30T15:24:06.198Z",
   "totalItems": 150,
-  "totalArchived": 154001,
-  "newPapersAdded": 195,
+  "totalArchived": 154187,
+  "newPapersAdded": 186,
   "institutionBreakdown": {
-    "KAIST": 19,
-    "SNU": 31,
+    "KAIST": 13,
+    "SNU": 37,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 4,
-    "Korea University": 9,
+    "POSTECH": 0,
+    "Korea University": 13,
     "IBS": 100,
-    "UNIST": 1,
+    "UNIST": 2,
     "Hanyang University": 1,
-    "KIST": 2,
-    "GIST": 4,
-    "Kyung Hee University": 3,
+    "KIST": 1,
+    "GIST": 1,
+    "Kyung Hee University": 4,
     "Pusan National University": 2
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 68,
-    "Biomedical": 40,
-    "Materials Science": 8,
-    "Neuroscience": 17,
-    "Cancer Research": 16,
-    "Computer Science": 1
+    "Biomedical": 42,
+    "Multidisciplinary": 74,
+    "Cancer Research": 18,
+    "Materials Science": 5,
+    "Neuroscience": 6,
+    "Computer Science": 5
   },
-  "multiInstitutional": 19,
+  "multiInstitutional": 20,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,12 +44,11 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Computationally Designed, Vapor-Phase Peptide-Imprinted Polymer as an Antibody-Free Synthetic Receptor for Tetrodotoxin",
-    "date": "2026-12-29T11:00:00.000Z",
+    "title": "Longitudinal liver enzyme changes during Korean medicine-based weight management in patients with elevated liver enzymes: a multicenter retrospective study",
+    "date": "2026-12-30T11:00:00.000Z",
     "institutions": [
       "IBS",
       "KAIST",
-      "KIST",
       "SNU"
     ]
   }
