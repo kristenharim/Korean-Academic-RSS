@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2026-12-30T15:24:06.198Z",
+  "lastUpdate": "2026-12-31T00:23:38.625Z",
   "totalItems": 150,
-  "totalArchived": 154187,
-  "newPapersAdded": 186,
+  "totalArchived": 154328,
+  "newPapersAdded": 141,
   "institutionBreakdown": {
-    "KAIST": 13,
-    "SNU": 37,
+    "KAIST": 3,
+    "SNU": 49,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 0,
-    "Korea University": 13,
-    "IBS": 100,
-    "UNIST": 2,
-    "Hanyang University": 1,
+    "POSTECH": 1,
+    "Korea University": 31,
+    "IBS": 81,
+    "UNIST": 1,
+    "Hanyang University": 3,
     "KIST": 1,
     "GIST": 1,
     "Kyung Hee University": 4,
-    "Pusan National University": 2
+    "Pusan National University": 1
   },
   "subjectAreaBreakdown": {
-    "Biomedical": 42,
-    "Multidisciplinary": 74,
-    "Cancer Research": 18,
-    "Materials Science": 5,
-    "Neuroscience": 6,
-    "Computer Science": 5
+    "Biomedical": 34,
+    "Multidisciplinary": 72,
+    "Cancer Research": 17,
+    "Neuroscience": 14,
+    "Materials Science": 7,
+    "Computer Science": 6
   },
-  "multiInstitutional": 20,
+  "multiInstitutional": 22,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,12 +44,10 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Longitudinal liver enzyme changes during Korean medicine-based weight management in patients with elevated liver enzymes: a multicenter retrospective study",
+    "title": "Inpatient Violence in Male Forensic Patients With Schizophrenia: Predictive Validity of the HCR-20<sup>V3</sup> and an Integrated Clinical Risk Model",
     "date": "2026-12-30T11:00:00.000Z",
     "institutions": [
-      "IBS",
-      "KAIST",
-      "SNU"
+      "KAIST"
     ]
   }
 }
