@@ -1,31 +1,32 @@
 {
-  "lastUpdate": "2027-01-01T00:13:02.509Z",
+  "lastUpdate": "2027-01-01T15:57:18.284Z",
   "totalItems": 150,
-  "totalArchived": 154639,
-  "newPapersAdded": 165,
+  "totalArchived": 154785,
+  "newPapersAdded": 146,
   "institutionBreakdown": {
-    "KAIST": 12,
-    "SNU": 57,
+    "KAIST": 17,
+    "SNU": 80,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 4,
-    "Korea University": 25,
-    "IBS": 71,
+    "POSTECH": 5,
+    "Korea University": 20,
+    "IBS": 52,
     "UNIST": 1,
-    "Hanyang University": 3,
+    "Hanyang University": 4,
     "KIST": 0,
-    "GIST": 1,
-    "Kyung Hee University": 5,
-    "Pusan National University": 1
+    "GIST": 2,
+    "Kyung Hee University": 9,
+    "Pusan National University": 2
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 88,
-    "Neuroscience": 9,
-    "Biomedical": 28,
-    "Cancer Research": 17,
-    "Materials Science": 8
+    "Multidisciplinary": 77,
+    "Biomedical": 36,
+    "Computer Science": 4,
+    "Cancer Research": 16,
+    "Neuroscience": 7,
+    "Materials Science": 10
   },
-  "multiInstitutional": 26,
+  "multiInstitutional": 36,
   "institutions": [
     "KAIST",
     "SNU",
@@ -43,11 +44,13 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Polymerization-Induced Phase Separation in Colloidal Crystals Enables Rewritable and Printable Photonic Papers",
-    "date": "2026-12-31T11:00:00.000Z",
+    "title": "Changes in diet quality and cardiovascular health following an 8-week age-tailored lifestyle intervention in adults with elevated blood pressure or stage 1 hypertension",
+    "date": "2027-01-01T11:00:00.000Z",
     "institutions": [
-      "GIST",
-      "KAIST"
+      "IBS",
+      "KAIST",
+      "Kyung Hee University",
+      "SNU"
     ]
   }
 }
