@@ -1,32 +1,31 @@
 {
-  "lastUpdate": "2026-12-31T15:33:47.061Z",
+  "lastUpdate": "2027-01-01T00:13:02.509Z",
   "totalItems": 150,
-  "totalArchived": 154474,
-  "newPapersAdded": 146,
+  "totalArchived": 154639,
+  "newPapersAdded": 165,
   "institutionBreakdown": {
-    "KAIST": 16,
-    "SNU": 88,
+    "KAIST": 12,
+    "SNU": 57,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 2,
-    "Korea University": 39,
-    "IBS": 44,
+    "POSTECH": 4,
+    "Korea University": 25,
+    "IBS": 71,
     "UNIST": 1,
-    "Hanyang University": 6,
-    "KIST": 3,
-    "GIST": 5,
-    "Kyung Hee University": 10,
-    "Pusan National University": 5
+    "Hanyang University": 3,
+    "KIST": 0,
+    "GIST": 1,
+    "Kyung Hee University": 5,
+    "Pusan National University": 1
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 85,
-    "Biomedical": 35,
-    "Materials Science": 2,
-    "Cancer Research": 17,
+    "Multidisciplinary": 88,
     "Neuroscience": 9,
-    "Computer Science": 2
+    "Biomedical": 28,
+    "Cancer Research": 17,
+    "Materials Science": 8
   },
-  "multiInstitutional": 42,
+  "multiInstitutional": 26,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,10 +43,10 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Simulated Microgravity (SMG) Triggers Regenerative and Reduces Senescence-Associated Markers in Tissue-Resident Stem Cells via a MYO7B-Regulated FAK/ERK1/2-PI3K/Akt Signaling Cascade",
+    "title": "Polymerization-Induced Phase Separation in Colloidal Crystals Enables Rewritable and Printable Photonic Papers",
     "date": "2026-12-31T11:00:00.000Z",
     "institutions": [
-      "IBS",
+      "GIST",
       "KAIST"
     ]
   }
