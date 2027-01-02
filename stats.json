@@ -1,32 +1,32 @@
 {
-  "lastUpdate": "2027-01-01T15:57:18.284Z",
+  "lastUpdate": "2027-01-02T00:32:40.399Z",
   "totalItems": 150,
-  "totalArchived": 154785,
-  "newPapersAdded": 146,
+  "totalArchived": 154901,
+  "newPapersAdded": 116,
   "institutionBreakdown": {
-    "KAIST": 17,
-    "SNU": 80,
+    "KAIST": 18,
+    "SNU": 32,
     "Yonsei University": 0,
     "SKKU": 0,
-    "POSTECH": 5,
+    "POSTECH": 1,
     "Korea University": 20,
-    "IBS": 52,
-    "UNIST": 1,
-    "Hanyang University": 4,
+    "IBS": 100,
+    "UNIST": 0,
+    "Hanyang University": 0,
     "KIST": 0,
     "GIST": 2,
-    "Kyung Hee University": 9,
-    "Pusan National University": 2
+    "Kyung Hee University": 5,
+    "Pusan National University": 1
   },
   "subjectAreaBreakdown": {
-    "Multidisciplinary": 77,
-    "Biomedical": 36,
+    "Multidisciplinary": 89,
+    "Biomedical": 29,
     "Computer Science": 4,
-    "Cancer Research": 16,
-    "Neuroscience": 7,
-    "Materials Science": 10
+    "Cancer Research": 13,
+    "Neuroscience": 9,
+    "Materials Science": 6
   },
-  "multiInstitutional": 36,
+  "multiInstitutional": 24,
   "institutions": [
     "KAIST",
     "SNU",
@@ -44,12 +44,11 @@
   ],
   "mlClassificationEnabled": false,
   "latestItem": {
-    "title": "Changes in diet quality and cardiovascular health following an 8-week age-tailored lifestyle intervention in adults with elevated blood pressure or stage 1 hypertension",
+    "title": "Molecular characteristics and disinfection by-product formation potential of microplastic-derived dissolved organic matter from plastics with contrasting UV stabilizer formulations",
     "date": "2027-01-01T11:00:00.000Z",
     "institutions": [
       "IBS",
       "KAIST",
-      "Kyung Hee University",
       "SNU"
     ]
   }
